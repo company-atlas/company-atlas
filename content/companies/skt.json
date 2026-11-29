@@ -1,0 +1,152 @@
+{
+  "id": "skt",
+  "name": "SK텔레콤",
+  "nameEn": "SK Telecom",
+  "country": "한국",
+  "industry": "통신·미디어",
+  "tagline": "가입자가 가장 많은 국내 1위 이동통신사, AI 사업으로 변신 중",
+  "about": "우리나라에서 휴대폰 가입자가 가장 많은 이동통신 회사예요. 자회사 SK브로드밴드로 인터넷·IPTV도 하고, 최근에는 AI 데이터센터와 AI 서비스(에이닷)를 새 성장 사업으로 키우고 있어요. 2025년 4월 해킹으로 유심 정보가 유출되는 사고를 겪으면서, 2025년 매출은 17조 992억 원으로 줄고 영업이익은 41% 감소했어요.",
+  "info": [
+    [
+      "상장 여부",
+      "상장 · 코스피 017670"
+    ]
+  ],
+  "website": "https://www.sktelecom.com",
+  "currency": "KRW",
+  "group_head": "최태원 (SK그룹)",
+  "businesses": [
+    [
+      "이동통신",
+      "5G·LTE 휴대폰 요금"
+    ],
+    [
+      "유선·미디어",
+      "SK브로드밴드 인터넷·IPTV"
+    ],
+    [
+      "AI 데이터센터",
+      "AI용 데이터센터 구축·운영"
+    ],
+    [
+      "AI 서비스",
+      "에이닷, AI 에이전트"
+    ]
+  ],
+  "business_details": [
+    {
+      "detail": "휴대폰 이동통신 서비스를 팔고 매달 요금을 받아요. 매출의 대부분을 차지해요.",
+      "examples": "5G·LTE 요금제, T우주",
+      "photo": null
+    },
+    {
+      "detail": "자회사 SK브로드밴드가 초고속 인터넷과 IPTV(B tv), 기업용 회선을 팔아요.",
+      "examples": "초고속 인터넷, B tv",
+      "photo": null
+    },
+    {
+      "detail": "AI 학습·서비스에 쓰이는 데이터센터를 짓고 운영해요. 아마존(AWS)과 손잡고 울산에 AI 데이터센터를 짓고 있어요.",
+      "examples": "AI 데이터센터, GPU 클라우드",
+      "photo": null
+    },
+    {
+      "detail": "AI 비서 '에이닷'과 기업용 AI 서비스를 만들어요.",
+      "examples": "에이닷, 기업용 AI",
+      "photo": null
+    }
+  ],
+  "history": [
+    [
+      "1984",
+      "한국이동통신서비스로 설립"
+    ],
+    [
+      "1994",
+      "선경그룹(현 SK그룹)이 인수"
+    ],
+    [
+      "1996",
+      "세계 처음으로 CDMA 이동통신 상용화"
+    ],
+    [
+      "1997",
+      "회사 이름을 SK텔레콤으로 변경"
+    ],
+    [
+      "2019",
+      "국내 통신3사와 함께 세계 첫 5G 상용화"
+    ],
+    [
+      "2021",
+      "투자 부문을 SK스퀘어로 떼어 냄"
+    ],
+    [
+      "2025",
+      "해킹으로 유심 정보가 유출되는 사고, 실적 크게 감소"
+    ]
+  ],
+  "rivals": [
+    [
+      "통신",
+      [
+        [
+          "KT",
+          "한국",
+          "kt"
+        ],
+        [
+          "LG유플러스",
+          "한국"
+        ]
+      ]
+    ]
+  ],
+  "sources": "SK텔레콤 2025년 4분기·연간 실적 발표",
+  "sources_ids": {
+    "krx_stock_code": "017670"
+  },
+  "share": {
+    "title": "본사·자회사별 매출 비중",
+    "note": "2025년 연결 매출(17조 992억 원) 기준이에요(회사 실적 발표). SK텔레콤 본사(별도) 매출 12조 511억 원을 뺀 나머지가 SK브로드밴드 등 자회사 몫이에요(내부 거래 조정 포함).",
+    "items": [
+      [
+        "SK텔레콤 본사 (이동통신 등)",
+        12.0511
+      ],
+      [
+        "SK브로드밴드 등 자회사",
+        5.0481
+      ]
+    ]
+  },
+  "financials_text": {
+    "unit": "조 원",
+    "annualTitle": "연도별 (최근 5년)",
+    "annualNote": "",
+    "quarterlyNote": ""
+  },
+  "logo_url": [
+    "commons:SK Telecom logo",
+    "wiki:en:SK Telecom",
+    "wiki:ko:SK텔레콤",
+    "page:"
+  ],
+  "logo_reject": [
+    "Broadband",
+    "T1",
+    "Planet",
+    "Square",
+    "hynix",
+    "Wyverns",
+    "Knights"
+  ],
+  "highlights": [
+    {
+      "label": "시가총액"
+    }
+  ],
+  "financials_fallback": {
+    "annual": [],
+    "quarterly": []
+  }
+}

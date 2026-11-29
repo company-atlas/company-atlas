@@ -1,0 +1,169 @@
+{
+  "id": "mcdonalds",
+  "name": "맥도날드",
+  "nameEn": "McDonald's",
+  "country": "미국",
+  "industry": "유통·소비재",
+  "tagline": "전 세계 100여 개 나라에 4만 5천여 개 매장을 둔 세계 최대 햄버거 체인",
+  "about": "세계에서 가장 큰 햄버거 체인이에요. 매장의 약 95%를 가맹점주가 운영하고, 맥도날드는 가맹점에서 받는 임대료와 로열티로 돈을 버는 구조예요. 그래서 '햄버거를 파는 부동산 회사'라는 말도 있어요. 2025년 매출은 269억 달러였고, 전 세계 매장 매출은 1,390억 달러를 넘었어요.",
+  "info": [
+    [
+      "설립연도",
+      "1955년"
+    ],
+    [
+      "본사 위치",
+      "미국 일리노이주 시카고"
+    ],
+    [
+      "대표",
+      "크리스 켐친스키 CEO"
+    ],
+    [
+      "상장 여부",
+      "상장 · 뉴욕증권거래소 MCD"
+    ]
+  ],
+  "website": "https://corporate.mcdonalds.com",
+  "currency": "USD",
+  "businesses": [
+    [
+      "가맹점 수입",
+      "임대료, 로열티"
+    ],
+    [
+      "직영점",
+      "회사가 직접 운영하는 매장"
+    ],
+    [
+      "기타",
+      "기술 서비스, 브랜드 라이선스"
+    ]
+  ],
+  "business_details": [
+    {
+      "detail": "가맹점주에게 매장 건물·땅을 빌려주고 임대료를 받고, 매출의 일정 비율을 로열티로 받아요. 매출의 60%가 넘고 이익의 대부분이 여기서 나와요.",
+      "examples": "임대료, 로열티, 가맹비",
+      "photo": null
+    },
+    {
+      "detail": "회사가 직접 운영하는 매장의 햄버거·음료 판매 매출이에요.",
+      "examples": "빅맥, 맥너겟, 감자튀김",
+      "photo": [
+        {
+          "q": "McDonald's restaurant exterior",
+          "need": [
+            "mcdonald"
+          ]
+        }
+      ]
+    },
+    {
+      "detail": "가맹점에 제공하는 기술·디지털 서비스와 브랜드 라이선스 수입이에요.",
+      "examples": "앱·주문 키오스크, 라이선스",
+      "photo": null
+    }
+  ],
+  "history": [
+    [
+      "1940",
+      "맥도날드 형제가 캘리포니아에 식당 개업"
+    ],
+    [
+      "1955",
+      "레이 크록이 첫 프랜차이즈 매장을 열고 회사 설립"
+    ],
+    [
+      "1961",
+      "레이 크록이 형제에게서 회사를 사들임"
+    ],
+    [
+      "1965",
+      "주식 상장"
+    ],
+    [
+      "1968",
+      "빅맥 전국 판매 시작"
+    ],
+    [
+      "1988",
+      "한국 첫 매장 (서울 압구정) 개점"
+    ],
+    [
+      "2018",
+      "본사를 시카고 도심으로 이전"
+    ]
+  ],
+  "rivals": [
+    [
+      "외식",
+      [
+        [
+          "얌 브랜즈 (KFC·타코벨)",
+          "미국"
+        ],
+        [
+          "레스토랑 브랜즈 인터내셔널 (버거킹)",
+          "캐나다"
+        ],
+        [
+          "웬디스",
+          "미국"
+        ]
+      ]
+    ]
+  ],
+  "sources": "맥도날드 2025년 4분기·연간 실적 발표",
+  "sources_ids": {
+    "ticker": "MCD"
+  },
+  "share": {
+    "title": "수입 구조",
+    "note": "2025년 연간 매출(268억 8,500만 달러) 기준이에요(회사 실적 발표).",
+    "items": [
+      [
+        "가맹점 수입 (임대료·로열티)",
+        16548
+      ],
+      [
+        "직영점 매출",
+        9690
+      ],
+      [
+        "기타",
+        647
+      ]
+    ]
+  },
+  "financials_text": {
+    "unit": "억 달러",
+    "annualTitle": "회계연도별 (최근 5년)",
+    "annualNote": "",
+    "quarterlyNote": ""
+  },
+  "logo_url": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/McDonald%27s_Golden_Arches.svg",
+    "commons:McDonald's Golden Arches",
+    "wiki:en:McDonald's",
+    "page:"
+  ],
+  "logo_reject": [
+    "Monopoly",
+    "Ronald",
+    "Playplace",
+    "McCafe",
+    "McCafé",
+    "restaurant",
+    "Restaurant",
+    "Building"
+  ],
+  "highlights": [
+    {
+      "label": "시가총액"
+    }
+  ],
+  "financials_fallback": {
+    "annual": [],
+    "quarterly": []
+  }
+}

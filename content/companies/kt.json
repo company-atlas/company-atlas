@@ -1,0 +1,136 @@
+{
+  "id": "kt",
+  "name": "KT",
+  "nameEn": "KT Corporation",
+  "country": "한국",
+  "industry": "통신·미디어",
+  "tagline": "옛 한국통신에서 출발한, 유선·무선 통신과 IPTV·클라우드를 하는 통신 회사",
+  "about": "1981년 정부가 세운 한국전기통신공사(한국통신)에서 출발해 2002년 민영화된 통신 회사예요. 휴대폰과 집 인터넷·전화, IPTV(지니 TV)를 팔고, 자회사로 BC카드·KT클라우드·KT에스테이트(부동산) 등을 거느리고 있어요. 2025년 매출은 28조 2,442억 원, 영업이익은 부동산 분양이익 덕에 2조 4,691억 원으로 크게 늘었어요.",
+  "info": [
+    [
+      "상장 여부",
+      "상장 · 코스피 030200"
+    ]
+  ],
+  "website": "https://corp.kt.com",
+  "currency": "KRW",
+  "businesses": [
+    [
+      "무선",
+      "5G·LTE 휴대폰 요금"
+    ],
+    [
+      "유선·미디어",
+      "초고속 인터넷, 지니 TV"
+    ],
+    [
+      "기업 서비스",
+      "AI·IT, 기업 회선"
+    ],
+    [
+      "자회사",
+      "BC카드, KT클라우드, KT에스테이트"
+    ]
+  ],
+  "business_details": [
+    {
+      "detail": "휴대폰 이동통신 서비스를 팔아요. 2025년 말 휴대폰 가입자의 81.8%가 5G를 써요.",
+      "examples": "5G·LTE 요금제",
+      "photo": null
+    },
+    {
+      "detail": "집 인터넷과 전화, IPTV 지니 TV를 팔아요. 초고속 인터넷 가입자가 국내에서 가장 많아요.",
+      "examples": "초고속 인터넷, 지니 TV, 집 전화",
+      "photo": null
+    },
+    {
+      "detail": "기업과 공공기관에 통신 회선, AI·IT 시스템, 데이터센터 서비스를 팔아요.",
+      "examples": "기업 회선, AI 전환(AX), IT 서비스",
+      "photo": null
+    },
+    {
+      "detail": "카드 결제망 BC카드, 클라우드 회사 KT클라우드, 부동산 개발 KT에스테이트 같은 자회사를 거느려요.",
+      "examples": "BC카드, KT클라우드, KT에스테이트, KT스카이라이프",
+      "photo": null
+    }
+  ],
+  "history": [
+    [
+      "1981",
+      "한국전기통신공사로 설립"
+    ],
+    [
+      "1998",
+      "증시 상장"
+    ],
+    [
+      "2002",
+      "정부 지분을 모두 팔아 민영화"
+    ],
+    [
+      "2009",
+      "자회사 KTF와 합병, 국내 처음 아이폰 출시"
+    ],
+    [
+      "2019",
+      "국내 통신3사와 함께 세계 첫 5G 상용화"
+    ],
+    [
+      "2025",
+      "불법 기지국을 이용한 무단 소액결제 해킹 사고, 영업이익 2조 원 넘김"
+    ]
+  ],
+  "rivals": [
+    [
+      "통신",
+      [
+        [
+          "SK텔레콤",
+          "한국",
+          "skt"
+        ],
+        [
+          "LG유플러스",
+          "한국"
+        ]
+      ]
+    ]
+  ],
+  "sources": "KT 2025년 연간 실적 발표 보도",
+  "sources_ids": {
+    "krx_stock_code": "030200"
+  },
+  "financials_text": {
+    "unit": "조 원",
+    "annualTitle": "연도별 (최근 5년)",
+    "annualNote": "",
+    "quarterlyNote": ""
+  },
+  "logo_url": [
+    "commons:KT Corporation logo",
+    "wiki:en:KT Corporation",
+    "wiki:ko:KT",
+    "page:"
+  ],
+  "logo_reject": [
+    "Wiz",
+    "Sports",
+    "Skylife",
+    "Cloud",
+    "Estate",
+    "Genie",
+    "BC",
+    "Sonicboom",
+    "Freetel",
+    "KTF"
+  ],
+  "highlights": [
+    {
+      "label": "시가총액"
+    }
+  ],
+  "financials_fallback": {
+    "annual": [],
+    "quarterly": []
+  }
+}
