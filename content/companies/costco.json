@@ -48,7 +48,7 @@
     {
       "detail": "과자·음료·생수·세제 같은 식품과 생활용품을 대용량으로 싸게 팔아요. 매출에서 가장 큰 부분이에요.",
       "examples": "가공식품, 음료, 생활용품, 커클랜드 시그니처",
-      "photo": null
+      "photo": "file:Costco Neihu Warehouse 1st Floor Food Area 20160320b.jpg"
     },
     {
       "detail": "고기, 빵, 과일·채소 같은 신선식품을 팔아요. 매장에서 직접 굽는 빵과 로티세리 치킨이 유명해요.",
@@ -58,14 +58,7 @@
     {
       "detail": "TV·노트북 같은 가전, 가구, 의류, 타이어 등 식품이 아닌 상품을 팔아요.",
       "examples": "가전, 가구, 의류, 타이어",
-      "photo": [
-        {
-          "q": "Costco warehouse interior",
-          "need": [
-            "costco"
-          ]
-        }
-      ]
+      "photo": null
     },
     {
       "detail": "매장 옆 주유소, 약국, 안경점과 연회비가 있어요. 연회비는 매출에서는 작지만 이익에서는 큰 비중을 차지해요.",
@@ -126,7 +119,8 @@
   ],
   "sources": "코스트코 2026 회계연도 4분기·연간 실적 발표",
   "sources_ids": {
-    "ticker": "COST"
+    "ticker": "COST",
+    "quarter_label": "end"
   },
   "financials_text": {
     "unit": "억 달러",

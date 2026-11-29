@@ -121,6 +121,7 @@
     "quarterlyNote": ""
   },
   "logo_url": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Kakao_CI_yellow.svg",
     "commons:Kakao logo",
     "wiki:en:Kakao",
     "wiki:ko:카카오 (기업)",
@@ -138,7 +139,8 @@
     "Story",
     "Brain",
     "Friends",
-    "Daum"
+    "Daum",
+    "Fashion"
   ],
   "highlights": [
     {

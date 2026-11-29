@@ -157,6 +157,7 @@
     "quarterlyNote": ""
   },
   "logo_url": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Naver_Logotype.svg",
     "commons:Naver Logotype",
     "wiki:en:Naver Corporation",
     "wiki:ko:네이버 (기업)",
@@ -172,7 +173,8 @@
     "Papago",
     "Cloud",
     "Clova",
-    "Snow"
+    "Snow",
+    "banner"
   ],
   "highlights": [
     {

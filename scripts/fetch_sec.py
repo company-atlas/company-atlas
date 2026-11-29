@@ -97,7 +97,7 @@ def fy_label(end):
     return 'FY%d' % d.year
 
 
-def collect(facts):
+def collect(facts, end_labels=False):
     series = {k: split(periods(facts, names)) for k, names in CONCEPTS.items()}
     ends_a = sorted({k for k in series['rev'][0]}, key=lambda k: k[1])
     annual = []
@@ -106,11 +106,12 @@ def collect(facts):
         if row[1] is not None and row[3] is not None:
             annual.append(row)
     ends_q = sorted({k for k in series['rev'][1]}, key=lambda k: k[1])
-    # 보통은 기간 가운데 날짜로 분기 이름을 붙여요. 분기 길이가 들쭉날쭉해서(코스트코 12·12·12·16주)
-    # 이름이 겹치면, 끝나는 날짜 기준으로 다시 붙여요.
-    names = [label_quarter(*k) for k in ends_q]
-    if len(set(names)) != len(names):
+    # 보통은 기간 가운데 날짜로 분기 이름을 붙여요. 분기 길이가 들쭉날쭉한 회사(코스트코 12·12·12·16주)는
+    # 기업 파일 sources_ids에 "quarter_label": "end"를 적어, 끝나는 날짜 기준으로 붙여요.
+    if end_labels:
         names = [label_quarter_end(k[1]) for k in ends_q]
+    else:
+        names = [label_quarter(*k) for k in ends_q]
     quarterly = []
     for k, name in zip(ends_q, names):
         row = [name] + [series[m][1].get(k) for m in ('rev', 'op', 'ni')]
@@ -164,7 +165,7 @@ def main():
             continue
         try:
             data = get_json(BASE % cik.zfill(10), headers=headers)
-            annual, quarterly = collect(data.get('facts', {}))
+            annual, quarterly = collect(data.get('facts', {}), ids.get('quarter_label') == 'end')
             debug[c['id']] = concept_summary(data.get('facts', {}))
         except Exception as e:
             print('[실패] %s: %s' % (c['name'], e))
