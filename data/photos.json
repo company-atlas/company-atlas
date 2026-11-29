@@ -556,5 +556,23 @@
     "artist": "玄史生",
     "license": "CC0",
     "saved": "2026-11-29"
+  },
+  "cocacola-1": {
+    "path": "data/photos/cocacola-1.jpg",
+    "query": "[{\"need\": [\"coca\", \"bottle\"], \"q\": \"Coca-Cola glass bottles\"}]",
+    "title": "15-09-26-RalfR-WLC-0098 - Coca-Cola glass bottle (Germany).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0098_-_Coca-Cola_glass_bottle_(Germany).jpg",
+    "artist": "Ralf Roletschek",
+    "license": "Public domain",
+    "saved": "2026-11-29"
+  },
+  "mcdonalds-2": {
+    "path": "data/photos/mcdonalds-2.jpg",
+    "query": "[{\"need\": [\"mcdonald\"], \"q\": \"McDonald's restaurant exterior\"}]",
+    "title": "McDonald's Walsrode exterior 2026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Walsrode_exterior_2026.jpg",
+    "artist": "Steffen Mokosch",
+    "license": "CC BY-SA 3.0",
+    "saved": "2026-11-29"
   }
 }

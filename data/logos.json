@@ -769,5 +769,163 @@
     "ratio": 3.69,
     "override": true,
     "bg": null
+  },
+  "amore": {
+    "path": "data/logos/amore.ico",
+    "from": "https://www.apgroup.com/int/en/resource/images/favicon.ico",
+    "px": 256,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "commons:Amorepacific logo",
+      "wiki:en:Amorepacific",
+      "wiki:ko:아모레퍼시픽",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 1,
+    "override": false,
+    "bg": null
+  },
+  "cocacola": {
+    "path": "data/logos/cocacola.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Coca-Cola_logo.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Coca-Cola_logo.svg",
+      "commons:Coca-Cola logo",
+      "wiki:en:The Coca-Cola Company",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 3.19,
+    "override": true,
+    "bg": null
+  },
+  "hanwhaocean": {
+    "path": "data/logos/hanwhaocean.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanwha_Ocean_Logo.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "commons:Hanwha Ocean logo",
+      "wiki:en:Hanwha Ocean",
+      "wiki:ko:한화오션",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 1.28,
+    "override": true,
+    "bg": null
+  },
+  "intel": {
+    "path": "data/logos/intel.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Intel_logo_%282020%2C_light_blue%29.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "commons:Intel logo (2020, light blue)",
+      "wiki:en:Intel",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 2.54,
+    "override": true,
+    "bg": null
+  },
+  "krafton": {
+    "path": "data/logos/krafton.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Krafton_Logo.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "commons:Krafton logo",
+      "wiki:en:Krafton",
+      "wiki:ko:크래프톤",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 6.01,
+    "override": true,
+    "bg": null
+  },
+  "kt": {
+    "path": "data/logos/kt.svg",
+    "from": "https://upload.wikimedia.org/wikipedia/commons/2/22/KT_Corp_2D_logo.svg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "commons:KT Corporation logo",
+      "wiki:en:KT Corporation",
+      "wiki:ko:KT",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 1.23,
+    "override": true,
+    "bg": null
+  },
+  "mcdonalds": {
+    "path": "data/logos/mcdonalds.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/McDonald%27s_Golden_Arches.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/McDonald%27s_Golden_Arches.svg",
+      "commons:McDonald's Golden Arches",
+      "wiki:en:McDonald's",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 1.14,
+    "override": true,
+    "bg": null
+  },
+  "nike": {
+    "path": "data/logos/nike.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg",
+      "commons:Nike logo",
+      "wiki:en:Nike, Inc.",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 2.81,
+    "override": true,
+    "bg": null
+  },
+  "oracle": {
+    "path": "data/logos/oracle.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Oracle_logo.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "commons:Oracle logo",
+      "wiki:en:Oracle Corporation",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 7.7,
+    "override": true,
+    "bg": null
+  },
+  "skt": {
+    "path": "data/logos/skt.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/SK_Telecom_Logo.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
+    "logo_url": [
+      "commons:SK Telecom logo",
+      "wiki:en:SK Telecom",
+      "wiki:ko:SK텔레콤",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 2.54,
+    "override": true,
+    "bg": null
   }
 }

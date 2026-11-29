@@ -1,4 +1,9 @@
 {
+  "amore": {
+    "_no_summary": [
+      2026
+    ]
+  },
   "celltrion": {
     "_no_summary": [
       2026
@@ -294,6 +299,11 @@
     ]
   },
   "hanwhaaero": {
+    "_no_summary": [
+      2026
+    ]
+  },
+  "hanwhaocean": {
     "_no_summary": [
       2026
     ]
@@ -907,6 +917,183 @@
     ]
   },
   "koreanair": {
+    "_no_summary": [
+      2026
+    ]
+  },
+  "krafton": {
+    "2022": [
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "영업수익"
+      ],
+      [
+        "CIS",
+        "dart_TotalSellingGeneralAdministrativeExpenses",
+        "영업비용"
+      ],
+      [
+        "CIS",
+        "dart_OperatingIncomeLoss",
+        "영업이익"
+      ],
+      [
+        "CIS",
+        "dart_OtherGains",
+        "기타수익"
+      ],
+      [
+        "CIS",
+        "dart_OtherLosses",
+        "기타비용"
+      ],
+      [
+        "CIS",
+        "ifrs-full_FinanceIncome",
+        "금융수익"
+      ],
+      [
+        "CIS",
+        "ifrs-full_FinanceCosts",
+        "금융비용"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "지분법손익"
+      ],
+      [
+        "CIS",
+        "ifrs-full_ProfitLossBeforeTax",
+        "법인세비용차감전순이익(손실)"
+      ],
+      [
+        "CIS",
+        "ifrs-full_IncomeTaxExpenseContinuingOperations",
+        "법인세비용(수익)"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "계속영업순이익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "중단영업순손실"
+      ],
+      [
+        "CIS",
+        "ifrs-full_ProfitLoss",
+        "당기순이익"
+      ],
+      [
+        "CIS",
+        "ifrs-full_OtherComprehensiveIncome",
+        "기타포괄손익"
+      ],
+      [
+        "CIS",
+        "ifrs-full_OtherComprehensiveIncomeNetOfTaxGainsLossesFromInvestmentsInEquityInstruments",
+        "기타포괄손익-공정가치측정금융자산평가손익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "순확정급여부채의 재측정요소"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "지분법자본변동"
+      ],
+      [
+        "CIS",
+        "ifrs-full_GainsLossesOnExchangeDifferencesOnTranslationNetOfTax",
+        "해외사업환산손익"
+      ],
+      [
+        "CIS",
+        "ifrs-full_ComprehensiveIncome",
+        "당기총포괄이익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "계속영업이익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "중단영업손실"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "지배기업소유주에 귀속될 당기순이익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "계속영업손실"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "중단영업손실"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "비지배기업소유주에 귀속될 당기순손실"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "지배기업 소유주지분"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "비지배지분"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "계속기업기본주당이익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "중단영업기본주당손실"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "기본주당이익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "계속영업희석주당이익"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "중단영업희석주당손실"
+      ],
+      [
+        "CIS",
+        "-표준계정코드 미사용-",
+        "희석주당이익"
+      ]
+    ],
+    "_no_summary": [
+      2026
+    ]
+  },
+  "kt": {
     "_no_summary": [
       2026
     ]
@@ -1932,6 +2119,11 @@
     "_no_summary": [
       2021,
       2022,
+      2026
+    ]
+  },
+  "skt": {
+    "_no_summary": [
       2026
     ]
   }
