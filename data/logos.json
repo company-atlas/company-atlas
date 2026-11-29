@@ -675,18 +675,19 @@
     "bg": null
   },
   "kakao": {
-    "path": "data/logos/kakao.png",
-    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Fashion_by_kakao_Logo.png",
-    "px": 300,
-    "saved": "2026-11-28",
+    "path": "data/logos/kakao.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Kakao_CI_yellow.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
     "logo_url": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Kakao_CI_yellow.svg",
       "commons:Kakao logo",
       "wiki:en:Kakao",
       "wiki:ko:카카오 (기업)",
       "page:"
     ],
     "logo_site": null,
-    "ratio": 1.0,
+    "ratio": 3.12,
     "override": true,
     "bg": null
   },
@@ -707,18 +708,19 @@
     "bg": null
   },
   "naver": {
-    "path": "data/logos/naver.png",
-    "from": "https://www.navercorp.com/img/tmp/search-banner-02.png",
-    "px": 504,
-    "saved": "2026-11-28",
+    "path": "data/logos/naver.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Naver_Logotype.svg",
+    "px": 1024,
+    "saved": "2026-11-29",
     "logo_url": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Naver_Logotype.svg",
       "commons:Naver Logotype",
       "wiki:en:Naver Corporation",
       "wiki:ko:네이버 (기업)",
       "page:"
     ],
     "logo_site": null,
-    "ratio": 1.78,
+    "ratio": 5.21,
     "override": true,
     "bg": null
   },

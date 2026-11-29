@@ -3827,7 +3827,7 @@ window.ATLAS_COMPANIES = [
    "unit": "억 달러",
    "annualTitle": "회계연도별 (최근 5년)",
    "annualNote": "엑슨모빌은 미국 공시 자동 수집 자료에 연간 실적이 빠져 있어서, 회사가 발표한 연간 실적(매출과 기타 수입 합계, 순이익)을 직접 넣었어요.",
-   "quarterlyNote": "",
+   "quarterlyNote": "2025년 4분기 실적은 미국 공시 자동 수집 자료에 따로 나와 있지 않아 빠져 있어요.",
    "labels": [
     "매출",
     "순이익"
@@ -6105,6 +6105,7 @@ window.ATLAS_COMPANIES = [
   ],
   "sources": "카카오 2025년 연간 실적 발표",
   "logo_url": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Kakao_CI_yellow.svg",
    "commons:Kakao logo",
    "wiki:en:Kakao",
    "wiki:ko:카카오 (기업)",
@@ -6122,7 +6123,8 @@ window.ATLAS_COMPANIES = [
    "Story",
    "Brain",
    "Friends",
-   "Daum"
+   "Daum",
+   "Fashion"
   ],
   "highlights": [
    {
@@ -6307,8 +6309,9 @@ window.ATLAS_COMPANIES = [
    "https://finance.naver.com/item/main.naver?code=035720",
    "네이버 증권"
   ],
-  "logo": "data/logos/kakao.png",
-  "logoSmall": false
+  "logo": "data/logos/kakao.svg",
+  "logoSmall": false,
+  "logoWide": true
  },
  {
   "id": "kbfg",
@@ -9814,6 +9817,7 @@ window.ATLAS_COMPANIES = [
    ]
   },
   "logo_url": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Naver_Logotype.svg",
    "commons:Naver Logotype",
    "wiki:en:Naver Corporation",
    "wiki:ko:네이버 (기업)",
@@ -9829,7 +9833,8 @@ window.ATLAS_COMPANIES = [
    "Papago",
    "Cloud",
    "Clova",
-   "Snow"
+   "Snow",
+   "banner"
   ],
   "highlights": [
    {
@@ -10014,7 +10019,7 @@ window.ATLAS_COMPANIES = [
    "https://finance.naver.com/item/main.naver?code=035420",
    "네이버 증권"
   ],
-  "logo": "data/logos/naver.png",
+  "logo": "data/logos/naver.svg",
   "logoSmall": false,
   "logoWide": true
  },
@@ -10544,49 +10549,49 @@ window.ATLAS_COMPANIES = [
    ],
    "quarterly": [
     [
-     "24.4Q",
+     "24.3Q",
      351,
      219,
      193
     ],
     [
-     "25.1Q",
+     "24.4Q",
      393,
      240,
      221
     ],
     [
-     "25.2Q",
+     "25.1Q",
      441,
      216,
      188
     ],
     [
-     "25.3Q",
+     "25.2Q",
      467,
      284,
      264
     ],
     [
-     "25.4Q",
+     "25.3Q",
      570,
      360,
      319
     ],
     [
-     "26.1Q",
+     "25.4Q",
      681,
      443,
      430
     ],
     [
-     "26.2Q",
+     "26.1Q",
      816,
      535,
      583
     ],
     [
-     "26.3Q",
+     "26.2Q",
      962,
      637,
      597
@@ -10620,42 +10625,42 @@ window.ATLAS_COMPANIES = [
      130387000000,
      120067000000
     ],
-    "24.4Q": [
+    "24.3Q": [
      35082000000,
      21869000000,
      19309000000
     ],
-    "25.1Q": [
+    "24.4Q": [
      39331000000,
      24034000000,
      22091000000
     ],
-    "25.2Q": [
+    "25.1Q": [
      44062000000,
      21638000000,
      18775000000
     ],
-    "25.3Q": [
+    "25.2Q": [
      46743000000,
      28440000000,
      26422000000
     ],
-    "25.4Q": [
+    "25.3Q": [
      57006000000,
      36010000000,
      31910000000
     ],
-    "26.1Q": [
+    "25.4Q": [
      68127000000,
      44299000000,
      42960000000
     ],
-    "26.2Q": [
+    "26.1Q": [
      81615000000,
      53536000000,
      58321000000
     ],
-    "26.3Q": [
+    "26.2Q": [
      96221000000,
      63734000000,
      59688000000
@@ -14434,7 +14439,7 @@ window.ATLAS_COMPANIES = [
    "unit": "억 달러",
    "annualTitle": "회계연도별 (최근 5년)",
    "annualNote": "2026년 6월에 상장해서, 상장 전 실적은 상장신고서에 공개된 2025년 매출만 보여드려요.",
-   "quarterlyNote": "",
+   "quarterlyNote": "2025년 4분기 실적은 미국 공시 자동 수집 자료에 따로 나와 있지 않아 빠져 있어요.",
    "labels": [
     "매출",
     "영업이익",
