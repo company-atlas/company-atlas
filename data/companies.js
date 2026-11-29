@@ -1098,6 +1098,7 @@ window.ATLAS_COMPANIES = [
    ]
   },
   "logo_url": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg",
    "commons:Amorepacific logo",
    "wiki:en:Amorepacific",
    "wiki:ko:아모레퍼시픽",
@@ -1114,7 +1115,8 @@ window.ATLAS_COMPANIES = [
    "Museum",
    "building",
    "Building",
-   "HQ"
+   "HQ",
+   "favicon"
   ],
   "highlights": [
    {
