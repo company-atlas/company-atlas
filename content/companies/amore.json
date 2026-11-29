@@ -133,6 +133,7 @@
     "quarterlyNote": ""
   },
   "logo_url": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg",
     "commons:Amorepacific logo",
     "wiki:en:Amorepacific",
     "wiki:ko:아모레퍼시픽",
@@ -149,7 +150,8 @@
     "Museum",
     "building",
     "Building",
-    "HQ"
+    "HQ",
+    "favicon"
   ],
   "highlights": [
     {
