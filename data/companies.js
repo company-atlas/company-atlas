@@ -1,5 +1,5 @@
 // 이 파일은 scripts/build.py가 자동으로 만들어요. 직접 고치지 말고 content/ 폴더를 고쳐 주세요.
-window.ATLAS_META = {"fx": {"usdKrw": 1334.9, "asOf": "2026년 11월 27일 유럽중앙은행 기준환율"}, "updated": "2026년 11월 30일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "lgensol", "samsungbio", "hyundai", "semco", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "sk", "hana", "kia", "samsungsdi", "hanwhaaero", "mobis", "doosanenerbility", "hdhhi", "koreanair", "naver", "lge", "kakao", "posco", "hybe", "skt", "hanwhaocean", "krafton", "kt", "amore"], "미국": ["nvidia", "apple", "microsoft", "alphabet", "amazon", "spacex", "broadcom", "meta", "tesla", "anthropic", "lilly", "berkshire", "walmart", "jpmorgan", "visa", "micron", "amd", "jnj", "exxon", "mastercard", "netflix", "palantir", "costco", "coupang", "disney", "oracle", "intel", "cocacola", "mcdonalds", "nike"]}};
+window.ATLAS_META = {"fx": {"usdKrw": 1330.9, "asOf": "2026년 11월 30일 유럽중앙은행 기준환율"}, "updated": "2026년 12월 1일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "lgensol", "samsungbio", "hyundai", "semco", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "sk", "hana", "kia", "samsungsdi", "hanwhaaero", "mobis", "doosanenerbility", "hdhhi", "koreanair", "naver", "lge", "kakao", "posco", "hybe", "skt", "hanwhaocean", "krafton", "kt", "amore"], "미국": ["nvidia", "apple", "microsoft", "alphabet", "amazon", "spacex", "broadcom", "meta", "tesla", "anthropic", "lilly", "berkshire", "walmart", "jpmorgan", "visa", "micron", "amd", "jnj", "exxon", "mastercard", "netflix", "palantir", "costco", "coupang", "disney", "oracle", "intel", "cocacola", "mcdonalds", "nike"]}};
 window.ATLAS_COMPANIES = [
  {
   "id": "alphabet",
@@ -6075,7 +6075,7 @@ window.ATLAS_COMPANIES = [
    ],
    [
     "대표",
-    "정의선 · 무뇨스 바르셀로 호세 안토니오 · 최영일"
+    "정의선 · 무뇨스 바르셀로 호세 안토니오 · 이승조"
    ],
    [
     "상장 여부",
@@ -18495,12 +18495,6 @@ window.ATLAS_COMPANIES = [
    ],
    "quarterly": [
     [
-     "24.3Q",
-     1680,
-     67,
-     46
-    ],
-    [
      "24.4Q",
      1788,
      79,
@@ -18541,6 +18535,12 @@ window.ATLAS_COMPANIES = [
      1861,
      94,
      64
+    ],
+    [
+     "26.3Q",
+     1868,
+     78,
+     49
     ]
    ],
    "source": "SEC EDGAR",
@@ -18570,11 +18570,6 @@ window.ATLAS_COMPANIES = [
      706413000000,
      29825000000,
      21893000000
-    ],
-    "24.3Q": [
-     168003000000,
-     6708000000,
-     4577000000
     ],
     "24.4Q": [
      178830000000,
@@ -18610,6 +18605,11 @@ window.ATLAS_COMPANIES = [
      186100000000,
      9383000000,
      6366000000
+    ],
+    "26.3Q": [
+     186757000000,
+     7770000000,
+     4945000000
     ]
    }
   },
