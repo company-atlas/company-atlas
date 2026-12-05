@@ -1098,10 +1098,11 @@ window.ATLAS_COMPANIES = [
    ]
   },
   "logo_url": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg?width=1200",
    "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg",
-   "commons:Amorepacific logo",
-   "wiki:en:Amorepacific",
    "wiki:ko:아모레퍼시픽",
+   "wiki:en:Amorepacific",
+   "commons:Amorepacific logo",
    "page:"
   ],
   "logo_reject": [
@@ -1301,8 +1302,9 @@ window.ATLAS_COMPANIES = [
    "https://finance.naver.com/item/main.naver?code=090430",
    "네이버 증권"
   ],
-  "logo": "data/logos/amore.ico",
-  "logoSmall": false
+  "logo": "data/logos/amore.png",
+  "logoSmall": false,
+  "logoWide": true
  },
  {
   "id": "anthropic",

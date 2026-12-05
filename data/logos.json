@@ -771,20 +771,21 @@
     "bg": null
   },
   "amore": {
-    "path": "data/logos/amore.ico",
-    "from": "https://www.apgroup.com/int/en/resource/images/favicon.ico",
-    "px": 256,
-    "saved": "2026-11-29",
+    "path": "data/logos/amore.png",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg?width=1200",
+    "px": 64,
+    "saved": "2026-12-05",
     "logo_url": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg?width=1200",
       "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg",
-      "commons:Amorepacific logo",
-      "wiki:en:Amorepacific",
       "wiki:ko:아모레퍼시픽",
+      "wiki:en:Amorepacific",
+      "commons:Amorepacific logo",
       "page:"
     ],
     "logo_site": null,
-    "ratio": 1,
-    "override": false,
+    "ratio": 10.0,
+    "override": true,
     "bg": null
   },
   "cocacola": {
