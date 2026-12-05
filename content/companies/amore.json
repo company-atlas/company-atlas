@@ -133,10 +133,11 @@
     "quarterlyNote": ""
   },
   "logo_url": [
+    "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg?width=1200",
     "https://commons.wikimedia.org/wiki/Special:FilePath/AMOREPACIFIC_logo.svg",
-    "commons:Amorepacific logo",
-    "wiki:en:Amorepacific",
     "wiki:ko:아모레퍼시픽",
+    "wiki:en:Amorepacific",
+    "commons:Amorepacific logo",
     "page:"
   ],
   "logo_reject": [

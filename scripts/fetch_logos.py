@@ -325,11 +325,13 @@ def fetch_one(c):
     urls, domain = candidates(site)
     found = []
     for url in urls:
+        if any(r.lower() in url.lower() for r in (c.get('logo_reject') or [])):
+            continue  # 제외하기로 한 그림(예: 'favicon')은 자동으로 찾을 때도 쓰지 않아요
         got = try_url(url)
         if got:
             found.append(got)
     best = max(found, key=lambda g: g['px'], default=None)
-    if not best or best['px'] < 128:
+    if (not best or best['px'] < 128) and 'favicon' not in [r.lower() for r in (c.get('logo_reject') or [])]:
         g = try_url(google_favicon(domain))
         if g and (not best or g['px'] > best['px']):
             best = g
