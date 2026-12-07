@@ -1,4 +1,84 @@
 {
+  "abbvie": {
+    "BusinessAcquisitionsProFormaNetIncomeLoss": {
+      "n": 10,
+      "last_end": "2024-12-31",
+      "last_form": "10-K",
+      "last_filed": "2026-02-20"
+    },
+    "BusinessAcquisitionsProFormaRevenue": {
+      "n": 10,
+      "last_end": "2024-12-31",
+      "last_form": "10-K",
+      "last_filed": "2026-02-20"
+    },
+    "NetIncomeLoss": {
+      "n": 172,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "NetIncomeLossAttributableToNoncontrollingInterest": {
+      "n": 86,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "NetIncomeLossAvailableToCommonStockholdersBasic": {
+      "n": 203,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "NetIncomeLossAvailableToCommonStockholdersDiluted": {
+      "n": 134,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "OperatingIncomeLoss": {
+      "n": 179,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "OtherOperatingIncomeExpenseNet": {
+      "n": 73,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "ProfitLoss": {
+      "n": 86,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "RevenueFromContractWithCustomerExcludingAssessedTax": {
+      "n": 34,
+      "last_end": "2025-12-31",
+      "last_form": "10-K",
+      "last_filed": "2026-02-20"
+    },
+    "Revenues": {
+      "n": 164,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-03"
+    },
+    "RoyaltyRevenue": {
+      "n": 1,
+      "last_end": "2014-12-31",
+      "last_form": "10-K",
+      "last_filed": "2016-02-19"
+    },
+    "SalesRevenueNet": {
+      "n": 77,
+      "last_end": "2017-12-31",
+      "last_form": "10-K",
+      "last_filed": "2018-02-16"
+    }
+  },
   "alphabet": {
     "ContractWithCustomerLiabilityRevenueRecognized": {
       "n": 35,
@@ -65,6 +145,80 @@
       "last_end": "2026-09-30",
       "last_form": "10-Q",
       "last_filed": "2026-10-29"
+    }
+  },
+  "amat": {
+    "BusinessAcquisitionsProFormaNetIncomeLoss": {
+      "n": 10,
+      "last_end": "2012-07-29",
+      "last_form": "10-Q",
+      "last_filed": "2012-08-23"
+    },
+    "BusinessAcquisitionsProFormaRevenue": {
+      "n": 10,
+      "last_end": "2012-07-29",
+      "last_form": "10-Q",
+      "last_filed": "2012-08-23"
+    },
+    "ContractWithCustomerLiabilityRevenueRecognized": {
+      "n": 31,
+      "last_end": "2026-07-26",
+      "last_form": "10-Q",
+      "last_filed": "2026-08-20"
+    },
+    "EntityWideDisclosureOnGeographicAreasRevenueFromExternalCustomersAttributedToEntitysCountryOfDomicile": {
+      "n": 3,
+      "last_end": "2010-10-31",
+      "last_form": "10-K",
+      "last_filed": "2010-12-10"
+    },
+    "IncreaseDecreaseInDeferredRevenueAndCustomerAdvancesAndDeposits": {
+      "n": 50,
+      "last_end": "2018-10-28",
+      "last_form": "10-K",
+      "last_filed": "2018-12-13"
+    },
+    "NetIncomeLoss": {
+      "n": 316,
+      "last_end": "2026-07-26",
+      "last_form": "10-Q",
+      "last_filed": "2026-08-20"
+    },
+    "OperatingIncomeLoss": {
+      "n": 228,
+      "last_end": "2026-07-26",
+      "last_form": "10-Q",
+      "last_filed": "2026-08-20"
+    },
+    "RevenueFromContractWithCustomerExcludingAssessedTax": {
+      "n": 84,
+      "last_end": "2026-07-26",
+      "last_form": "10-Q",
+      "last_filed": "2026-08-20"
+    },
+    "Revenues": {
+      "n": 52,
+      "last_end": "2021-01-31",
+      "last_form": "10-Q",
+      "last_filed": "2021-02-25"
+    },
+    "SalesRevenueNet": {
+      "n": 184,
+      "last_end": "2018-04-29",
+      "last_form": "10-Q",
+      "last_filed": "2018-05-24"
+    },
+    "SegmentReportingInformationOperatingIncomeLoss": {
+      "n": 13,
+      "last_end": "2011-05-01",
+      "last_form": "10-Q",
+      "last_filed": "2011-05-31"
+    },
+    "SegmentReportingInformationRevenueFromExternalCustomers": {
+      "n": 13,
+      "last_end": "2011-05-01",
+      "last_form": "10-Q",
+      "last_filed": "2011-05-31"
     }
   },
   "amazon": {
@@ -562,6 +716,146 @@
       "last_filed": "2011-02-28"
     }
   },
+  "bofa": {
+    "BrokerageCommissionsRevenue": {
+      "n": 112,
+      "last_end": "2018-12-31",
+      "last_form": "10-K",
+      "last_filed": "2019-02-26"
+    },
+    "EntityWideDisclosureOnGeographicAreasRevenueFromExternalCustomersAttributedToEntitysCountryOfDomicile": {
+      "n": 14,
+      "last_end": "2012-12-31",
+      "last_form": "10-K",
+      "last_filed": "2013-02-28"
+    },
+    "EntityWideDisclosureOnGeographicAreasRevenueFromExternalCustomersAttributedToForeignCountries": {
+      "n": 14,
+      "last_end": "2012-12-31",
+      "last_form": "10-K",
+      "last_filed": "2013-02-28"
+    },
+    "FairValueLiabilitiesMeasuredOnRecurringBasisGainLossIncludedInTradingRevenue": {
+      "n": 1,
+      "last_end": "2011-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2011-05-05"
+    },
+    "InterestRevenueExpense": {
+      "n": 24,
+      "last_end": "2012-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-11-02"
+    },
+    "InterestRevenueExpenseNet": {
+      "n": 22,
+      "last_end": "2014-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2014-07-29"
+    },
+    "InvestmentBankingRevenue": {
+      "n": 72,
+      "last_end": "2018-12-31",
+      "last_form": "10-K",
+      "last_filed": "2019-02-26"
+    },
+    "NetIncomeLoss": {
+      "n": 242,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-10-30"
+    },
+    "NetIncomeLossAvailableToCommonStockholdersBasic": {
+      "n": 241,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-10-30"
+    },
+    "NetIncomeLossAvailableToCommonStockholdersDiluted": {
+      "n": 164,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-10-30"
+    },
+    "NoninterestIncomeOtherOperatingIncome": {
+      "n": 238,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-10-30"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeBeforeTax": {
+      "n": 5,
+      "last_end": "2013-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-07"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeNetOfTax": {
+      "n": 5,
+      "last_end": "2013-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-07"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeTax": {
+      "n": 5,
+      "last_end": "2013-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-07"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentOnDerivativesIncludedInNetIncomeBeforeTax": {
+      "n": 6,
+      "last_end": "2012-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-11-02"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentOnDerivativesIncludedInNetIncomeNetOfTax": {
+      "n": 23,
+      "last_end": "2012-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-11-02"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentOnDerivativesIncludedInNetIncomeTax": {
+      "n": 6,
+      "last_end": "2012-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-11-02"
+    },
+    "ProfitLoss": {
+      "n": 4,
+      "last_end": "2011-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2011-08-04"
+    },
+    "Revenues": {
+      "n": 242,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-10-30"
+    },
+    "SegmentReportingEntityConsolidatedRevenue": {
+      "n": 13,
+      "last_end": "2011-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2011-05-05"
+    },
+    "SegmentReportingInformationProfitLoss": {
+      "n": 13,
+      "last_end": "2011-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2011-05-05"
+    },
+    "SegmentReportingInformationRevenue": {
+      "n": 42,
+      "last_end": "2013-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-07"
+    },
+    "SegmentReportingSegmentRevenue": {
+      "n": 13,
+      "last_end": "2011-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2011-05-05"
+    }
+  },
   "broadcom": {
     "AdjustmentsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivities": {
       "n": 21,
@@ -670,6 +964,310 @@
       "last_end": "2018-05-06",
       "last_form": "10-Q",
       "last_filed": "2018-06-14"
+    }
+  },
+  "caterpillar": {
+    "AdjustmentsNoncashItemsToReconcileNetIncomeLossToCashProvidedByUsedInOperatingActivitiesOther": {
+      "n": 14,
+      "last_end": "2011-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2011-08-04"
+    },
+    "ContractWithCustomerLiabilityRevenueRecognized": {
+      "n": 95,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "CostOfRevenue": {
+      "n": 132,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "EquityMethodInvestmentSummarizedFinancialInformationCostOfSalesOrRevenue": {
+      "n": 20,
+      "last_end": "2011-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2011-08-04"
+    },
+    "EquityMethodInvestmentSummarizedFinancialInformationGrossProfitLoss": {
+      "n": 76,
+      "last_end": "2015-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2015-10-30"
+    },
+    "EquityMethodInvestmentSummarizedFinancialInformationNetIncomeLoss": {
+      "n": 74,
+      "last_end": "2015-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2015-10-30"
+    },
+    "EquityMethodInvestmentSummarizedFinancialInformationNetSalesOrGrossRevenue": {
+      "n": 20,
+      "last_end": "2011-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2011-08-04"
+    },
+    "EquityMethodInvestmentSummarizedFinancialInformationRevenue": {
+      "n": 56,
+      "last_end": "2015-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2015-10-30"
+    },
+    "FinancialServicesRevenue": {
+      "n": 207,
+      "last_end": "2018-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2018-08-07"
+    },
+    "LicensesRevenue": {
+      "n": 36,
+      "last_end": "2018-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2018-08-07"
+    },
+    "MinorityInterestInNetIncomeLossJointVenturePartners": {
+      "n": 11,
+      "last_end": "2009-12-31",
+      "last_form": "10-K",
+      "last_filed": "2010-02-19"
+    },
+    "NetIncomeLoss": {
+      "n": 58,
+      "last_end": "2025-12-31",
+      "last_form": "DEF 14A",
+      "last_filed": "2026-04-30"
+    },
+    "NetIncomeLossAttributableToNoncontrollingInterest": {
+      "n": 224,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "NetIncomeLossAvailableToCommonStockholdersBasic": {
+      "n": 286,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "OperatingIncomeLoss": {
+      "n": 235,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax": {
+      "n": 13,
+      "last_end": "2013-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2013-08-02"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeTax": {
+      "n": 13,
+      "last_end": "2013-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2013-08-02"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeNetOfTax": {
+      "n": 13,
+      "last_end": "2013-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2013-08-02"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeTax": {
+      "n": 13,
+      "last_end": "2013-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2013-08-02"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax": {
+      "n": 28,
+      "last_end": "2012-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-08-06"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeTax": {
+      "n": 21,
+      "last_end": "2012-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-08-06"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentOnDerivativesIncludedInNetIncomeNetOfTax": {
+      "n": 34,
+      "last_end": "2012-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-08-06"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentOnDerivativesIncludedInNetIncomeTax": {
+      "n": 25,
+      "last_end": "2012-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2012-08-06"
+    },
+    "OtherOperatingIncomeExpenseNet": {
+      "n": 185,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "ProfitLoss": {
+      "n": 224,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "RevenueFromRelatedParties": {
+      "n": 25,
+      "last_end": "2020-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2020-05-06"
+    },
+    "Revenues": {
+      "n": 349,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "SalesRevenueNet": {
+      "n": 207,
+      "last_end": "2018-06-30",
+      "last_form": "10-Q",
+      "last_filed": "2018-08-07"
+    },
+    "SalesTypeLeaseRevenue": {
+      "n": 92,
+      "last_end": "2026-09-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-04"
+    },
+    "SegmentReportingInformationOperatingIncomeLoss": {
+      "n": 12,
+      "last_end": "2011-03-31",
+      "last_form": "10-Q",
+      "last_filed": "2011-05-23"
+    },
+    "ContractWithCustomerLiabilityCumulativeCatchUpAdjustmentToRevenueChangeInEstimateOfTransactionPrice": {
+      "n": 9,
+      "last_end": "2025-12-31",
+      "last_form": "10-K",
+      "last_filed": "2026-11-04"
+    }
+  },
+  "cisco": {
+    "ContractWithCustomerLiabilityRevenueRecognized": {
+      "n": 49,
+      "last_end": "2026-10-24",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-17"
+    },
+    "CostOfRevenue": {
+      "n": 31,
+      "last_end": "2011-10-29",
+      "last_form": "10-Q",
+      "last_filed": "2011-11-22"
+    },
+    "IncreaseDecreaseInDeferredRevenue": {
+      "n": 84,
+      "last_end": "2018-07-28",
+      "last_form": "10-K",
+      "last_filed": "2018-09-06"
+    },
+    "NetIncomeLoss": {
+      "n": 287,
+      "last_end": "2026-10-24",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-17"
+    },
+    "OperatingIncomeLoss": {
+      "n": 258,
+      "last_end": "2026-10-24",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-17"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax": {
+      "n": 8,
+      "last_end": "2013-04-27",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-21"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeTax": {
+      "n": 8,
+      "last_end": "2013-04-27",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-21"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeNetOfTax": {
+      "n": 8,
+      "last_end": "2013-04-27",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-21"
+    },
+    "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeTax": {
+      "n": 4,
+      "last_end": "2013-04-27",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-21"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax": {
+      "n": 11,
+      "last_end": "2012-10-27",
+      "last_form": "10-Q",
+      "last_filed": "2012-11-20"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeTax": {
+      "n": 11,
+      "last_end": "2012-10-27",
+      "last_form": "10-Q",
+      "last_filed": "2012-11-20"
+    },
+    "OtherComprehensiveIncomeReclassificationAdjustmentOnDerivativesIncludedInNetIncomeNetOfTax": {
+      "n": 14,
+      "last_end": "2012-10-27",
+      "last_form": "10-Q",
+      "last_filed": "2012-11-20"
+    },
+    "ProfitLoss": {
+      "n": 2,
+      "last_end": "2009-10-24",
+      "last_form": "10-Q",
+      "last_filed": "2009-11-18"
+    },
+    "RevenueFromContractWithCustomerExcludingAssessedTax": {
+      "n": 122,
+      "last_end": "2026-10-24",
+      "last_form": "10-Q",
+      "last_filed": "2026-11-17"
+    },
+    "Revenues": {
+      "n": 76,
+      "last_end": "2018-07-28",
+      "last_form": "10-K",
+      "last_filed": "2018-09-06"
+    },
+    "SalesRevenueGoodsNet": {
+      "n": 117,
+      "last_end": "2018-04-28",
+      "last_form": "10-Q",
+      "last_filed": "2018-05-22"
+    },
+    "SalesRevenueNet": {
+      "n": 150,
+      "last_end": "2018-04-28",
+      "last_form": "10-Q",
+      "last_filed": "2018-05-22"
+    },
+    "SalesRevenueServicesNet": {
+      "n": 117,
+      "last_end": "2018-04-28",
+      "last_form": "10-Q",
+      "last_filed": "2018-05-22"
+    },
+    "SegmentReportingInformationRevenue": {
+      "n": 4,
+      "last_end": "2013-04-27",
+      "last_form": "10-Q",
+      "last_filed": "2013-05-21"
     }
   },
   "cocacola": {

@@ -574,5 +574,23 @@
     "artist": "Steffen Mokosch",
     "license": "CC BY-SA 3.0",
     "saved": "2026-11-29"
+  },
+  "caterpillar-1": {
+    "path": "data/photos/caterpillar-1.jpg",
+    "query": "[{\"need\": [\"caterpillar\", \"excavator\"], \"q\": \"Caterpillar excavator\"}]",
+    "title": "Caterpillar 330 excavator on a pile of dirt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Caterpillar_330_excavator_on_a_pile_of_dirt.jpg",
+    "artist": "Matthew T Rader",
+    "license": "CC BY-SA 4.0",
+    "saved": "2026-12-07"
+  },
+  "hmm-1": {
+    "path": "data/photos/hmm-1.jpg",
+    "query": "[{\"need\": [\"algeciras\"], \"q\": \"HMM Algeciras ship\"}]",
+    "title": "HMM ALGECIRAS.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HMM_ALGECIRAS.jpg",
+    "artist": "kees torn",
+    "license": "CC BY-SA 2.0",
+    "saved": "2026-12-07"
   }
 }

@@ -929,5 +929,145 @@
     "ratio": 2.54,
     "override": true,
     "bg": null
+  },
+  "abbvie": {
+    "path": "data/logos/abbvie.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/AbbVie_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:AbbVie logo",
+      "wiki:en:AbbVie",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 5.33,
+    "override": true,
+    "bg": null
+  },
+  "amat": {
+    "path": "data/logos/amat.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Applied_Materials_Logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Applied Materials logo",
+      "wiki:en:Applied Materials",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 3.51,
+    "override": true,
+    "bg": null
+  },
+  "bofa": {
+    "path": "data/logos/bofa.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Bank_of_America_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Bank of America logo",
+      "wiki:en:Bank of America",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 9.86,
+    "override": true,
+    "bg": null
+  },
+  "caterpillar": {
+    "path": "data/logos/caterpillar.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Caterpillar_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Caterpillar logo",
+      "wiki:en:Caterpillar Inc.",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 5.6,
+    "override": true,
+    "bg": null
+  },
+  "cisco": {
+    "path": "data/logos/cisco.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Cisco_logo_blue_2016.svg",
+      "commons:Cisco logo",
+      "wiki:en:Cisco",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 1.89,
+    "override": true,
+    "bg": null
+  },
+  "hmm": {
+    "path": "data/logos/hmm.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/HMM_Logo_Basic_Form.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:HMM logo",
+      "wiki:en:HMM (company)",
+      "wiki:ko:HMM (기업)",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 2.33,
+    "override": true,
+    "bg": null
+  },
+  "lselectric": {
+    "path": "data/logos/lselectric.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/LS_Electric_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:LS Electric logo",
+      "wiki:en:LS Electric",
+      "wiki:ko:LS일렉트릭",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 6.27,
+    "override": true,
+    "bg": null
+  },
+  "meritz": {
+    "path": "data/logos/meritz.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Meritz_Logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Meritz logo",
+      "wiki:en:Meritz Financial Group",
+      "wiki:ko:메리츠금융지주",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 3.46,
+    "override": true,
+    "bg": null
+  },
+  "samsungfire": {
+    "path": "data/logos/samsungfire.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_Fire_%26_Marine_Insurance_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Samsung Fire & Marine Insurance logo",
+      "wiki:en:Samsung Fire & Marine Insurance",
+      "wiki:ko:삼성화재해상보험",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 9.76,
+    "override": true,
+    "bg": null
   }
 }
