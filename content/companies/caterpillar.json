@@ -1,0 +1,154 @@
+{
+  "id": "caterpillar",
+  "name": "캐터필러",
+  "nameEn": "Caterpillar",
+  "country": "미국",
+  "industry": "조선·기계",
+  "tagline": "굴착기·광산 트럭과 발전기 엔진을 만드는 세계 최대 건설·광산 장비 회사",
+  "about": "노란색 굴착기·불도저로 유명한 세계 최대 건설·광산 장비 회사예요. 최근에는 AI 데이터센터에 들어가는 비상 발전기와 가스터빈 수요가 크게 늘면서 발전·에너지 사업이 가장 빠르게 크고 있어요. 창립 100주년인 2025년 매출은 676억 달러로 사상 최대였어요.",
+  "info": [
+    [
+      "설립연도",
+      "1925년"
+    ],
+    [
+      "본사 위치",
+      "미국 텍사스주 어빙"
+    ],
+    [
+      "대표",
+      "조 크리드 CEO"
+    ],
+    [
+      "상장 여부",
+      "상장 · 뉴욕증권거래소 CAT"
+    ]
+  ],
+  "website": "https://www.caterpillar.com",
+  "currency": "USD",
+  "businesses": [
+    [
+      "건설 장비",
+      "굴착기, 불도저, 휠로더"
+    ],
+    [
+      "광산 장비",
+      "초대형 덤프트럭, 광산용 장비"
+    ],
+    [
+      "발전·에너지",
+      "발전기, 가스터빈, 엔진"
+    ],
+    [
+      "금융",
+      "장비 할부·리스"
+    ]
+  ],
+  "business_details": [
+    {
+      "detail": "도로·건물 공사에 쓰는 굴착기, 불도저, 휠로더 등을 만들어요.",
+      "examples": "굴착기, 불도저, 휠로더",
+      "photo": [
+        {
+          "q": "Caterpillar excavator",
+          "need": [
+            "caterpillar",
+            "excavator"
+          ]
+        }
+      ]
+    },
+    {
+      "detail": "광산에서 쓰는 초대형 덤프트럭과 채굴 장비를 만들어요. 구리 등 광물 수요에 따라 실적이 움직여요.",
+      "examples": "광산용 덤프트럭, 채굴 장비",
+      "photo": null
+    },
+    {
+      "detail": "데이터센터·공장용 발전기, 가스터빈(솔라 터빈스), 선박·기관차 엔진을 만들어요. 2025년 매출이 가장 큰 사업이에요.",
+      "examples": "발전기, 가스터빈, 엔진, 기관차",
+      "photo": null
+    },
+    {
+      "detail": "고객이 장비를 할부·리스로 살 수 있게 돈을 빌려줘요.",
+      "examples": "장비 할부, 리스",
+      "photo": null
+    }
+  ],
+  "history": [
+    [
+      "1925",
+      "홀트와 베스트 두 트랙터 회사가 합쳐 설립"
+    ],
+    [
+      "1929",
+      "주식 상장"
+    ],
+    [
+      "2022",
+      "본사를 일리노이주에서 텍사스주로 이전"
+    ],
+    [
+      "2025",
+      "조 크리드 CEO 취임, 창립 100주년에 매출 사상 최대"
+    ]
+  ],
+  "rivals": [
+    [
+      "건설·광산 장비",
+      [
+        [
+          "고마쓰",
+          "일본"
+        ],
+        [
+          "디어",
+          "미국"
+        ],
+        [
+          "볼보 건설기계",
+          "스웨덴"
+        ]
+      ]
+    ],
+    [
+      "발전",
+      [
+        [
+          "커민스",
+          "미국"
+        ]
+      ]
+    ]
+  ],
+  "sources": "캐터필러 2025년 4분기·연간 실적 발표",
+  "sources_ids": {
+    "ticker": "CAT"
+  },
+  "financials_text": {
+    "unit": "억 달러",
+    "annualTitle": "회계연도별 (최근 5년)",
+    "annualNote": "",
+    "quarterlyNote": ""
+  },
+  "logo_url": [
+    "commons:Caterpillar logo",
+    "wiki:en:Caterpillar Inc.",
+    "page:"
+  ],
+  "logo_reject": [
+    "Footwear",
+    "Cat_Financial",
+    "Solar_Turbines",
+    "Perkins",
+    "favicon"
+  ],
+  "highlights": [
+    {
+      "label": "시가총액"
+    }
+  ],
+  "financials_fallback": {
+    "annual": [],
+    "quarterly": []
+  }
+}
