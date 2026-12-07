@@ -592,5 +592,23 @@
     "artist": "kees torn",
     "license": "CC BY-SA 2.0",
     "saved": "2026-12-07"
+  },
+  "chevron-2": {
+    "path": "data/photos/chevron-2.jpg",
+    "query": "[{\"need\": [\"chevron\"], \"q\": \"Chevron gas station\"}]",
+    "title": "World's Largest Chevron 2023 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:World%27s_Largest_Chevron_2023_01.jpg",
+    "artist": "DarkNight0917",
+    "license": "CC BY-SA 4.0",
+    "saved": "2026-12-07"
+  },
+  "geaero-1": {
+    "path": "data/photos/geaero-1.jpg",
+    "query": "[{\"need\": [\"ge90\"], \"q\": \"GE90 engine\"}]",
+    "title": "General Electric GE90-115B.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:General_Electric_GE90-115B.jpg",
+    "artist": "Alston argodi",
+    "license": "CC BY-SA 4.0",
+    "saved": "2026-12-07"
   }
 }

@@ -1069,5 +1069,145 @@
     "ratio": 9.76,
     "override": true,
     "bg": null
+  },
+  "chevron": {
+    "path": "data/logos/chevron.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevron_Logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Chevron Logo",
+      "wiki:en:Chevron Corporation",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 0.9,
+    "override": true,
+    "bg": null
+  },
+  "geaero": {
+    "path": "data/logos/geaero.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/GE_Aerospace_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:GE Aerospace logo",
+      "wiki:en:GE Aerospace",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 4.25,
+    "override": true,
+    "bg": null
+  },
+  "hdelectric": {
+    "path": "data/logos/hdelectric.png",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/HD_Hyundai_Electric_logo_EN.png",
+    "px": 230,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:HD Hyundai Electric logo",
+      "wiki:en:HD Hyundai Electric",
+      "wiki:ko:HD현대일렉트릭",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 4.34,
+    "override": true,
+    "bg": null
+  },
+  "hyosung": {
+    "path": "data/logos/hyosung.jpg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyosung_Logo.jpg",
+    "px": 145,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Hyosung logo",
+      "wiki:en:Hyosung Heavy Industries",
+      "wiki:en:Hyosung",
+      "wiki:ko:효성중공업",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 1,
+    "override": true,
+    "bg": null
+  },
+  "koreazinc": {
+    "path": "data/logos/koreazinc.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Korea_Zinc_Logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Korea Zinc logo",
+      "wiki:en:Korea Zinc",
+      "wiki:ko:고려아연",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 5.62,
+    "override": true,
+    "bg": null
+  },
+  "lam": {
+    "path": "data/logos/lam.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Lam_Research_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Lam Research logo",
+      "wiki:en:Lam Research",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 2.96,
+    "override": true,
+    "bg": null
+  },
+  "pg": {
+    "path": "data/logos/pg.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Procter_%26_Gamble_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Procter & Gamble logo",
+      "wiki:en:Procter & Gamble",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 1.0,
+    "override": true,
+    "bg": null
+  },
+  "samsungsds": {
+    "path": "data/logos/samsungsds.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung_SDS_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:Samsung SDS logo",
+      "wiki:en:Samsung SDS",
+      "wiki:ko:삼성SDS",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 7.97,
+    "override": true,
+    "bg": null
+  },
+  "unitedhealth": {
+    "path": "data/logos/unitedhealth.svg",
+    "from": "https://commons.wikimedia.org/wiki/Special:FilePath/UnitedHealth_Group_logo.svg",
+    "px": 1024,
+    "saved": "2026-12-07",
+    "logo_url": [
+      "commons:UnitedHealth Group logo",
+      "wiki:en:UnitedHealth Group",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 13.04,
+    "override": true,
+    "bg": null
   }
 }
