@@ -97,7 +97,8 @@ def fy_label(end):
     return 'FY%d' % d.year
 
 
-def collect(facts, end_labels=False):
+def collect(facts, end_labels=False, spans=None):
+    """spans에 dict를 넘기면 기간 이름 → [시작일, 끝일]을 채워 줘요 (그래프에서 실제 기간을 보여주려고)."""
     series = {k: split(periods(facts, names)) for k, names in CONCEPTS.items()}
     ends_a = sorted({k for k in series['rev'][0]}, key=lambda k: k[1])
     annual = []
@@ -105,6 +106,8 @@ def collect(facts, end_labels=False):
         row = [fy_label(k[1])] + [series[m][0].get(k) for m in ('rev', 'op', 'ni')]
         if row[1] is not None and row[3] is not None:
             annual.append(row)
+            if spans is not None:
+                spans[row[0]] = list(k)
     ends_q = sorted({k for k in series['rev'][1]}, key=lambda k: k[1])
     # 보통은 기간 가운데 날짜로 분기 이름을 붙여요. 분기 길이가 들쭉날쭉한 회사(코스트코 12·12·12·16주)는
     # 기업 파일 sources_ids에 "quarter_label": "end"를 적어, 끝나는 날짜 기준으로 붙여요.
@@ -117,6 +120,8 @@ def collect(facts, end_labels=False):
         row = [name] + [series[m][1].get(k) for m in ('rev', 'op', 'ni')]
         if row[1] is not None and row[3] is not None:
             quarterly.append(row)
+            if spans is not None:
+                spans[name] = list(k)
     return annual[-5:], quarterly[-8:]
 
 
@@ -165,7 +170,8 @@ def main():
             continue
         try:
             data = get_json(BASE % cik.zfill(10), headers=headers)
-            annual, quarterly = collect(data.get('facts', {}), ids.get('quarter_label') == 'end')
+            spans = {}
+            annual, quarterly = collect(data.get('facts', {}), ids.get('quarter_label') == 'end', spans)
             debug[c['id']] = concept_summary(data.get('facts', {}))
         except Exception as e:
             print('[실패] %s: %s' % (c['name'], e))
@@ -182,6 +188,8 @@ def main():
             'exact_unit': '달러',
             'annual_exact': annual,
             'quarterly_exact': quarterly,
+            # 기간 이름 → [시작일, 끝일] (회계연도·분기가 실제로 언제부터 언제까지인지)
+            'periods': {r[0]: spans[r[0]] for r in annual + quarterly if r[0] in spans},
             'overview': {},
         })
         print('[완료] %s: 연간 %d개, 분기 %d개' % (c['name'], len(annual), len(quarterly)))

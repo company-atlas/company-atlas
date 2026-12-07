@@ -174,7 +174,8 @@ button, input, select { font: inherit; color: inherit; }
 .chart-labels div.active { color: var(--ink); font-weight: 700; }
 /* 기간을 고르면 나오는 정확한 금액 */
 .chart-detail { border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF; }
-.chart-detail .cd-head { display: flex; align-items: center; gap: 8px; font-size: 16px; }
+.chart-detail .cd-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 16px; }
+.chart-detail .cd-period { font-size: 14px; color: var(--muted); }
 .chart-detail .cd-tag { font-size: 12px; color: var(--accent); background: var(--hero); border-radius: 999px; padding: 2px 8px; }
 .chart-detail .cd-rows { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; }
 .chart-detail .cd-rows div { display: flex; align-items: center; gap: 8px; font-size: 15px; }

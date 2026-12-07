@@ -125,6 +125,20 @@ document.addEventListener('DOMContentLoaded', function () {
     return '<span class="cd-chg ' + cls + '" title="' + what + ' (' + e(pl) + '과 비교)">' + what + ' ' + text + '</span>';
   }
 
+  // 기간 이름(26.2Q 등)이 실제로 언제부터 언제까지인지: "2026년 4월 27일 ~ 7월 26일", 달 단위면 "2025년 7월 ~ 9월"
+  function periodText(label) {
+    var p = f.periods && f.periods[label];
+    if (!p) return '';
+    function parts(d) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d); return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : null; }
+    var s = parts(p[0]), t = parts(p[1]);
+    if (!s || !t) return '';
+    var monthly = s[2] === 1 && t[2] === new Date(t[0], t[1], 0).getDate();
+    function one(d, withYear) {
+      return (withYear ? d[0] + '년 ' : '') + d[1] + '월' + (monthly ? '' : ' ' + d[2] + '일');
+    }
+    return one(s, true) + ' ~ ' + one(t, t[0] !== s[0]);
+  }
+
   function showDetail(i) {
     var data = rows();
     if (i == null || !data[i]) i = data.length - 1;
@@ -133,6 +147,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var names = f.labels || [];
     document.getElementById('chart-detail').innerHTML =
       '<div class="cd-head"><strong>' + e(r[0]) + '</strong>' +
+      (periodText(r[0]) ? '<span class="cd-period">' + e(periodText(r[0])) + '</span>' : '') +
       (i === data.length - 1 ? '<span class="cd-tag">가장 최근</span>' : '') + '</div>' +
       '<div class="cd-rows">' + r.slice(1).map(function (v, k) {
         return '<div><span class="sw" style="background: ' + SERIES[k] + '"></span><span class="n">' + e(names[k] || '') + '</span>' +
@@ -140,7 +155,7 @@ document.addEventListener('DOMContentLoaded', function () {
           (v < 0 ? '<span class="cd-loss">손실</span>' : '') + change(r[0], k) + '</div>';
       }).join('') + '</div>' +
       '<p class="cd-hint">' + (window.matchMedia('(hover: hover)').matches ? '막대에 마우스를 올리면' : '막대를 누르면') +
-      ' 그 기간의 정확한 금액을 볼 수 있어요.</p>';
+      ' 그 기간의 정확한 금액과 실제 기간을 볼 수 있어요.</p>';
     root.querySelectorAll('.chart .group, .chart-labels div').forEach(function (g) {
       g.classList.toggle('active', Number(g.getAttribute('data-i')) === i);
     });
@@ -186,7 +201,8 @@ document.addEventListener('DOMContentLoaded', function () {
         }).join('') + '</div>';
     }).join('') + (neg ? '<div class="zero" style="top: ' + (8 + upH + labelSpace) + 'px" aria-hidden="true"></div>' : '');
     document.getElementById('chart-labels').innerHTML = data.map(function (r, gi) {
-      return '<div data-i="' + gi + '">' + e(r[0]) + '</div>';
+      var pt = periodText(r[0]);
+      return '<div data-i="' + gi + '"' + (pt ? ' title="' + e(pt) + '"' : '') + '>' + e(r[0]) + '</div>';
     }).join('');
     document.querySelector('#fin-table tbody').innerHTML = data.map(function (r) {
       return '<tr><td>' + e(r[0]) + '</td>' + r.slice(1).map(function (v) { return '<td>' + fmt(v) + '</td>'; }).join('') + '</tr>';

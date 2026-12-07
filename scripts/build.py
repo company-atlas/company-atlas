@@ -39,6 +39,26 @@ def to_krw_trillion(value, unit, rate):
     return None
 
 
+def periods_of(src, rows):
+    """미국 기업은 SEC 자료의 실제 날짜를, 한국 기업(DART)은 달력 기준(연간 1~12월, 분기 3개월)을 써요."""
+    got = src.get('periods') or {}
+    out = {}
+    for r in rows:
+        label = r[0]
+        if label in got:
+            out[label] = got[label]
+        elif src.get('source') == 'Open DART':
+            m = re.match(r'^(\d{4})$', label)
+            q = re.match(r'^(\d{2})\.(\d)Q$', label)
+            if m:
+                out[label] = ['%s-01-01' % m.group(1), '%s-12-31' % m.group(1)]
+            elif q:
+                y, n = 2000 + int(q.group(1)), int(q.group(2))
+                last = {1: '03-31', 2: '06-30', 3: '09-30', 4: '12-31'}[n]
+                out[label] = ['%d-%02d-01' % (y, n * 3 - 2), '%d-%s' % (y, last)]
+    return out
+
+
 def merge(c, fetched):
     """손으로 쓴 내용에 자동 수집 숫자를 덮어써요. 수집 값이 없으면 예비 값을 써요."""
     fin = dict(c['financials_text'])
@@ -54,6 +74,10 @@ def merge(c, fetched):
         fin['exactUnit'] = src['exact_unit']
         fin['exact'] = {r[0]: r[1:] for r in (src.get('annual_exact') or []) + (src.get('quarterly_exact') or [])
                         if r[0] in {x[0] for x in fin['annual'] + fin['quarterly']}}
+
+    # 기간 이름 → [시작일, 끝일]: 그래프에서 막대를 고르면 실제 기간을 보여줘요
+    if src:
+        fin['periods'] = periods_of(src, fin['annual'] + fin['quarterly'])
 
     out = {k: v for k, v in c.items() if k not in ('financials_fallback', 'financials_text', 'sources_ids')}
     out['financials'] = fin

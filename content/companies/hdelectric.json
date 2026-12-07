@@ -1,0 +1,149 @@
+{
+  "id": "hdelectric",
+  "name": "HD현대일렉트릭",
+  "nameEn": "HD Hyundai Electric",
+  "country": "한국",
+  "industry": "조선·기계",
+  "tagline": "초고압 변압기·배전반·전동기를 만드는 HD현대그룹의 전력기기 회사",
+  "about": "HD현대그룹의 전력기기 회사예요. 발전소에서 만든 전기를 멀리 보내고 나누는 초고압 변압기·차단기·배전반과, 기계를 돌리는 전동기를 만들어요. 미국 앨라배마에 변압기 공장이 있고, 2025년 북미 매출이 1조 6천억 원을 넘을 만큼 미국 비중이 커요. 2025년 매출은 약 4조 800억 원, 영업이익은 약 9,950억 원으로 5년 연속 늘며 사상 최대였어요.",
+  "info": [
+    [
+      "상장 여부",
+      "상장 · 코스피 267260"
+    ]
+  ],
+  "website": "https://www.hd-hyundaielectric.com",
+  "currency": "KRW",
+  "group_head": "정기선 (HD현대)",
+  "businesses": [
+    [
+      "전력기기",
+      "초고압 변압기, 고압 차단기"
+    ],
+    [
+      "배전기기",
+      "배전반, 중저압 차단기"
+    ],
+    [
+      "회전기기",
+      "전동기, 발전기"
+    ],
+    [
+      "에너지 솔루션",
+      "ESS, 전력 관리 시스템"
+    ]
+  ],
+  "business_details": [
+    {
+      "detail": "발전소·변전소에서 쓰는 초고압 변압기와 고압 차단기를 만들어요. 미국 전력회사와 AI 데이터센터 주문이 많아 이익을 가장 많이 내는 사업이에요.",
+      "examples": "초고압 변압기, 가스절연개폐장치(GIS)",
+      "photo": null
+    },
+    {
+      "detail": "공장·빌딩·데이터센터 안에서 전기를 나눠 보내는 배전반과 차단기를 만들어요. 2025년 충북 청주에 새 배전기기 공장을 지었어요.",
+      "examples": "배전반, 중저압 차단기",
+      "photo": null
+    },
+    {
+      "detail": "공장 기계와 배에 들어가는 전동기, 발전기를 만들어요.",
+      "examples": "고압·저압 전동기, 선박용 발전기",
+      "photo": null
+    },
+    {
+      "detail": "전기를 모아 두는 에너지저장장치(ESS)와 전력 설비를 관리하는 시스템을 공급해요. 2025년 미국 텍사스 ESS 사업도 따냈어요.",
+      "examples": "ESS, 전력 관리 솔루션",
+      "photo": null
+    }
+  ],
+  "history": [
+    [
+      "1977",
+      "현대중공업 중전기사업본부 출범"
+    ],
+    [
+      "1978",
+      "현대중전기로 독립, 변압기 공장 준공"
+    ],
+    [
+      "1993",
+      "현대중공업에 다시 합쳐짐"
+    ],
+    [
+      "2011",
+      "미국 앨라배마 변압기 공장 준공"
+    ],
+    [
+      "2017",
+      "현대중공업에서 분할해 현대일렉트릭으로 출범·상장"
+    ],
+    [
+      "2025",
+      "매출 4조 원 넘기며 사상 최대 실적"
+    ],
+    [
+      "2026",
+      "미국 공장 누적 변압기 1,000대 생산"
+    ]
+  ],
+  "rivals": [
+    [
+      "전력기기",
+      [
+        [
+          "효성중공업",
+          "한국",
+          "hyosung"
+        ],
+        [
+          "LS ELECTRIC",
+          "한국",
+          "lselectric"
+        ],
+        [
+          "히타치 에너지",
+          "스위스"
+        ],
+        [
+          "지멘스 에너지",
+          "독일"
+        ]
+      ]
+    ]
+  ],
+  "sources": "HD현대일렉트릭 2025년 실적 발표, 회사 연혁",
+  "sources_ids": {
+    "krx_stock_code": "267260"
+  },
+  "financials_text": {
+    "unit": "조 원",
+    "annualTitle": "연도별 (최근 5년)",
+    "annualNote": "",
+    "quarterlyNote": ""
+  },
+  "logo_url": [
+    "commons:HD Hyundai Electric logo",
+    "wiki:en:HD Hyundai Electric",
+    "wiki:ko:HD현대일렉트릭",
+    "page:"
+  ],
+  "logo_reject": [
+    "Heavy",
+    "Construction",
+    "Mipo",
+    "Marine",
+    "Robotics",
+    "Oilbank",
+    "Infracore",
+    "Samho",
+    "favicon"
+  ],
+  "highlights": [
+    {
+      "label": "시가총액"
+    }
+  ],
+  "financials_fallback": {
+    "annual": [],
+    "quarterly": []
+  }
+}
