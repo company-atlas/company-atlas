@@ -1209,5 +1209,26 @@
     "ratio": 13.04,
     "override": true,
     "bg": null
+  },
+  "woori": {
+    "path": "data/logos/woori.png",
+    "from": "https://zh.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+    "px": 15,
+    "saved": "2026-12-08",
+    "logo_url": [
+      "https://zh.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+      "https://en.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+      "https://ko.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+      "commons:Woori Financial Group",
+      "page:https://www.woorifg.com/kor/main.do",
+      "commons:Woori Financial Group logo",
+      "wiki:en:Woori Financial Group",
+      "wiki:ko:우리금융지주",
+      "page:"
+    ],
+    "logo_site": null,
+    "ratio": 8.58,
+    "override": true,
+    "bg": null
   }
 }

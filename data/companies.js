@@ -7454,7 +7454,7 @@ window.ATLAS_COMPANIES = [
   "financials": {
    "unit": "억 달러",
    "annualTitle": "회계연도별 (최근 5년)",
-   "annualNote": "GE는 2023년 GE 헬스케어, 2024년 GE 버노바를 떼어 냈어요. 그래서 오래된 해의 숫자는 지금의 GE 에어로스페이스와 바로 비교하기 어려울 수 있어요.",
+   "annualNote": "FY2021 숫자는 에너지 사업(GE 버노바)이 아직 함께 있던 때라 훨씬 크고 적자예요. FY2022부터는 떼어 낸 사업을 빼고 지금의 GE 에어로스페이스 기준으로 다시 계산한 숫자예요.",
    "quarterlyNote": "",
    "labels": [
     "매출",
@@ -28119,6 +28119,11 @@ window.ATLAS_COMPANIES = [
    ]
   },
   "logo_url": [
+   "https://zh.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+   "https://en.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+   "https://ko.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+   "commons:Woori Financial Group",
+   "page:https://www.woorifg.com/kor/main.do",
    "commons:Woori Financial Group logo",
    "wiki:en:Woori Financial Group",
    "wiki:ko:우리금융지주",
