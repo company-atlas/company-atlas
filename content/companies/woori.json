@@ -147,6 +147,11 @@
     "labelNoteNoRevenue": "금융회사는 물건을 팔지 않아서 일반 기업의 \"매출\" 대신 이자·수수료 등을 합친 \"영업수익\"을 쓰는데, 공시 재무제표에 이 합계가 한 줄로 나오지 않는 경우가 있어요. 그럴 때는 영업이익과 순이익만 보여드려요."
   },
   "logo_url": [
+    "https://zh.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+    "https://en.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+    "https://ko.wikipedia.org/wiki/Special:FilePath/Woori_Financial_Group_logo.png",
+    "commons:Woori Financial Group",
+    "page:https://www.woorifg.com/kor/main.do",
     "commons:Woori Financial Group logo",
     "wiki:en:Woori Financial Group",
     "wiki:ko:우리금융지주",
