@@ -1492,10 +1492,10 @@
       "last_filed": "2018-12-20"
     },
     "NetIncomeLoss": {
-      "n": 309,
+      "n": 314,
       "last_end": "2026-08-30",
       "last_form": "10-K",
-      "last_filed": "2026-10-07"
+      "last_filed": "2026-12-09"
     },
     "NetIncomeLossAttributableToNoncontrollingInterest": {
       "n": 273,
@@ -3152,16 +3152,16 @@
       "last_filed": "2023-02-24"
     },
     "ContractWithCustomerLiabilityRevenueRecognized": {
-      "n": 34,
-      "last_end": "2026-07-26",
+      "n": 36,
+      "last_end": "2026-10-25",
       "last_form": "10-Q",
-      "last_filed": "2026-08-26"
+      "last_filed": "2026-12-09"
     },
     "CostOfRevenue": {
-      "n": 280,
-      "last_end": "2026-07-26",
+      "n": 284,
+      "last_end": "2026-10-25",
       "last_form": "10-Q",
-      "last_filed": "2026-08-26"
+      "last_filed": "2026-12-09"
     },
     "DeferredRevenueAdditions": {
       "n": 8,
@@ -3182,16 +3182,16 @@
       "last_filed": "2020-02-20"
     },
     "NetIncomeLoss": {
-      "n": 314,
-      "last_end": "2026-07-26",
+      "n": 318,
+      "last_end": "2026-10-25",
       "last_form": "10-Q",
-      "last_filed": "2026-08-26"
+      "last_filed": "2026-12-09"
     },
     "OperatingIncomeLoss": {
-      "n": 225,
-      "last_end": "2026-07-26",
+      "n": 229,
+      "last_end": "2026-10-25",
       "last_form": "10-Q",
-      "last_filed": "2026-08-26"
+      "last_filed": "2026-12-09"
     },
     "OtherComprehensiveIncomeLossReclassificationAdjustmentForSaleOfSecuritiesIncludedInNetIncomeNetOfTax": {
       "n": 3,
@@ -3230,10 +3230,10 @@
       "last_filed": "2022-03-18"
     },
     "Revenues": {
-      "n": 280,
-      "last_end": "2026-07-26",
+      "n": 284,
+      "last_end": "2026-10-25",
       "last_form": "10-Q",
-      "last_filed": "2026-08-26"
+      "last_filed": "2026-12-09"
     }
   },
   "oracle": {
@@ -3868,10 +3868,10 @@
       "last_filed": "2009-07-30"
     },
     "NetIncomeLoss": {
-      "n": 234,
+      "n": 239,
       "last_end": "2026-09-30",
       "last_form": "10-K",
-      "last_filed": "2026-11-05"
+      "last_filed": "2026-12-09"
     },
     "NetIncomeLossAttributableToNoncontrollingInterest": {
       "n": 42,
