@@ -161,10 +161,10 @@
       "last_filed": "2012-08-23"
     },
     "ContractWithCustomerLiabilityRevenueRecognized": {
-      "n": 31,
-      "last_end": "2026-07-26",
-      "last_form": "10-Q",
-      "last_filed": "2026-08-20"
+      "n": 32,
+      "last_end": "2026-10-25",
+      "last_form": "10-K",
+      "last_filed": "2026-12-11"
     },
     "EntityWideDisclosureOnGeographicAreasRevenueFromExternalCustomersAttributedToEntitysCountryOfDomicile": {
       "n": 3,
@@ -179,22 +179,22 @@
       "last_filed": "2018-12-13"
     },
     "NetIncomeLoss": {
-      "n": 316,
-      "last_end": "2026-07-26",
-      "last_form": "10-Q",
-      "last_filed": "2026-08-20"
+      "n": 319,
+      "last_end": "2026-10-25",
+      "last_form": "10-K",
+      "last_filed": "2026-12-11"
     },
     "OperatingIncomeLoss": {
-      "n": 228,
-      "last_end": "2026-07-26",
-      "last_form": "10-Q",
-      "last_filed": "2026-08-20"
+      "n": 231,
+      "last_end": "2026-10-25",
+      "last_form": "10-K",
+      "last_filed": "2026-12-11"
     },
     "RevenueFromContractWithCustomerExcludingAssessedTax": {
-      "n": 84,
-      "last_end": "2026-07-26",
-      "last_form": "10-Q",
-      "last_filed": "2026-08-20"
+      "n": 87,
+      "last_end": "2026-10-25",
+      "last_form": "10-K",
+      "last_filed": "2026-12-11"
     },
     "Revenues": {
       "n": 52,

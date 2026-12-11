@@ -1,5 +1,5 @@
 // 이 파일은 scripts/build.py가 자동으로 만들어요. 직접 고치지 말고 content/ 폴더를 고쳐 주세요.
-window.ATLAS_META = {"fx": {"usdKrw": 1322.2, "asOf": "2026년 12월 10일 유럽중앙은행 기준환율"}, "updated": "2026년 12월 11일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "semco", "lgensol", "hyundai", "samsungbio", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "kia", "hanwhaaero", "samsungsdi", "hana", "doosanenerbility", "mobis", "sk", "lge", "hdhhi", "naver", "samsungfire", "lselectric", "woori", "hmm", "meritz", "hyosung", "posco", "hdelectric", "samsungsds", "koreazinc", "skt", "hanwhaocean", "kakao", "koreanair", "kt", "amore", "krafton", "hybe"], "미국": ["nvidia", "apple", "alphabet", "microsoft", "amazon", "broadcom", "spacex", "meta", "tesla", "lilly", "berkshire", "micron", "anthropic", "jpmorgan", "walmart", "amd", "visa", "exxon", "jnj", "mastercard", "intel", "abbvie", "cisco", "bofa", "amat", "costco", "caterpillar", "chevron", "unitedhealth", "lam", "geaero", "cocacola", "pg", "oracle", "palantir", "netflix", "mcdonalds", "disney", "nike", "coupang"]}};
+window.ATLAS_META = {"fx": {"usdKrw": 1325.5, "asOf": "2026년 12월 11일 유럽중앙은행 기준환율"}, "updated": "2026년 12월 12일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "semco", "lgensol", "hyundai", "samsungbio", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "kia", "hanwhaaero", "samsungsdi", "hana", "doosanenerbility", "mobis", "sk", "lge", "hdhhi", "naver", "samsungfire", "lselectric", "woori", "hmm", "meritz", "hyosung", "posco", "hdelectric", "samsungsds", "koreazinc", "skt", "hanwhaocean", "kakao", "koreanair", "kt", "amore", "krafton", "hybe"], "미국": ["nvidia", "apple", "alphabet", "microsoft", "amazon", "broadcom", "spacex", "meta", "tesla", "lilly", "berkshire", "micron", "anthropic", "jpmorgan", "walmart", "amd", "visa", "exxon", "jnj", "mastercard", "intel", "abbvie", "cisco", "bofa", "amat", "costco", "caterpillar", "chevron", "unitedhealth", "lam", "geaero", "cocacola", "pg", "oracle", "palantir", "netflix", "mcdonalds", "disney", "nike", "coupang"]}};
 window.ATLAS_COMPANIES = [
  {
   "id": "abbvie",
@@ -874,15 +874,15 @@ window.ATLAS_COMPANIES = [
   ],
   "highlights": [
    {
-    "value": 284,
+    "value": 344,
     "unit": "억 달러",
-    "label": "2025 회계연도 매출",
-    "note": "하루 평균 약 7,800만 달러"
+    "label": "2026 회계연도 매출",
+    "note": "하루 평균 약 9,400만 달러"
    },
    {
-    "value": 83,
+    "value": 111,
     "unit": "억 달러",
-    "label": "2025 회계연도 영업이익",
+    "label": "2026 회계연도 영업이익",
     "note": "본업으로 남긴 돈"
    },
    {
@@ -900,12 +900,6 @@ window.ATLAS_COMPANIES = [
     "순이익"
    ],
    "annual": [
-    [
-     "FY2021",
-     231,
-     69,
-     59
-    ],
     [
      "FY2022",
      258,
@@ -929,15 +923,15 @@ window.ATLAS_COMPANIES = [
      284,
      83,
      70
+    ],
+    [
+     "FY2026",
+     344,
+     111,
+     101
     ]
    ],
    "quarterly": [
-    [
-     "24.3Q",
-     70,
-     20,
-     17
-    ],
     [
      "24.4Q",
      72,
@@ -979,16 +973,17 @@ window.ATLAS_COMPANIES = [
      91,
      31,
      25
+    ],
+    [
+     "26.3Q",
+     104,
+     37,
+     27
     ]
    ],
    "source": "SEC EDGAR",
    "exactUnit": "달러",
    "exact": {
-    "FY2021": [
-     23063000000,
-     6889000000,
-     5888000000
-    ],
     "FY2022": [
      25785000000,
      7788000000,
@@ -1009,10 +1004,10 @@ window.ATLAS_COMPANIES = [
      8289000000,
      6998000000
     ],
-    "24.3Q": [
-     7045000000,
-     2046000000,
-     1731000000
+    "FY2026": [
+     34446000000,
+     11087000000,
+     10088000000
     ],
     "24.4Q": [
      7166000000,
@@ -1048,13 +1043,14 @@ window.ATLAS_COMPANIES = [
      9115000000,
      3075000000,
      2538000000
+    ],
+    "26.3Q": [
+     10409000000,
+     3658000000,
+     2718000000
     ]
    },
    "periods": {
-    "FY2021": [
-     "2020-10-26",
-     "2021-10-31"
-    ],
     "FY2022": [
      "2021-11-01",
      "2022-10-30"
@@ -1071,9 +1067,9 @@ window.ATLAS_COMPANIES = [
      "2024-10-28",
      "2025-10-26"
     ],
-    "24.3Q": [
-     "2024-07-29",
-     "2024-10-27"
+    "FY2026": [
+     "2025-10-27",
+     "2026-10-25"
     ],
     "24.4Q": [
      "2024-10-28",
@@ -1102,6 +1098,10 @@ window.ATLAS_COMPANIES = [
     "26.2Q": [
      "2026-04-27",
      "2026-07-26"
+    ],
+    "26.3Q": [
+     "2026-07-27",
+     "2026-10-25"
     ]
    }
   },
