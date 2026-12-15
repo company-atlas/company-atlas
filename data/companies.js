@@ -1,5 +1,5 @@
 // 이 파일은 scripts/build.py가 자동으로 만들어요. 직접 고치지 말고 content/ 폴더를 고쳐 주세요.
-window.ATLAS_META = {"fx": {"usdKrw": 1325.4, "asOf": "2026년 12월 14일 유럽중앙은행 기준환율"}, "updated": "2026년 12월 15일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "semco", "lgensol", "hyundai", "samsungbio", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "kia", "hanwhaaero", "samsungsdi", "hana", "doosanenerbility", "mobis", "sk", "lge", "hdhhi", "naver", "samsungfire", "lselectric", "woori", "hmm", "meritz", "hyosung", "posco", "hdelectric", "samsungsds", "koreazinc", "skt", "hanwhaocean", "kakao", "koreanair", "kt", "amore", "krafton", "hybe"], "미국": ["nvidia", "apple", "alphabet", "microsoft", "amazon", "broadcom", "spacex", "meta", "tesla", "lilly", "berkshire", "micron", "anthropic", "jpmorgan", "walmart", "amd", "visa", "exxon", "jnj", "mastercard", "intel", "abbvie", "cisco", "bofa", "amat", "costco", "caterpillar", "chevron", "unitedhealth", "lam", "geaero", "cocacola", "pg", "oracle", "palantir", "netflix", "mcdonalds", "disney", "nike", "coupang"]}};
+window.ATLAS_META = {"fx": {"usdKrw": 1341.5, "asOf": "2026년 12월 15일 유럽중앙은행 기준환율"}, "updated": "2026년 12월 16일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "semco", "lgensol", "hyundai", "samsungbio", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "kia", "hanwhaaero", "samsungsdi", "hana", "doosanenerbility", "mobis", "sk", "lge", "hdhhi", "naver", "samsungfire", "lselectric", "woori", "hmm", "meritz", "hyosung", "posco", "hdelectric", "samsungsds", "koreazinc", "skt", "hanwhaocean", "kakao", "koreanair", "kt", "amore", "krafton", "hybe"], "미국": ["nvidia", "apple", "alphabet", "microsoft", "amazon", "broadcom", "spacex", "meta", "tesla", "lilly", "berkshire", "micron", "anthropic", "jpmorgan", "walmart", "amd", "visa", "exxon", "jnj", "mastercard", "intel", "abbvie", "cisco", "bofa", "amat", "costco", "caterpillar", "chevron", "unitedhealth", "lam", "geaero", "cocacola", "pg", "oracle", "palantir", "netflix", "mcdonalds", "disney", "nike", "coupang"]}};
 window.ATLAS_COMPANIES = [
  {
   "id": "abbvie",
@@ -20419,12 +20419,6 @@ window.ATLAS_COMPANIES = [
    ],
    "quarterly": [
     [
-     "24.4Q",
-     141,
-     42,
-     32
-    ],
-    [
      "25.1Q",
      141,
      44,
@@ -20465,6 +20459,12 @@ window.ATLAS_COMPANIES = [
      193,
      67,
      48
+    ],
+    [
+     "26.4Q",
+     221,
+     74,
+     50
     ]
    ],
    "source": "SEC EDGAR",
@@ -20494,11 +20494,6 @@ window.ATLAS_COMPANIES = [
      67357000000,
      20606000000,
      17087000000
-    ],
-    "24.4Q": [
-     14059000000,
-     4220000000,
-     3151000000
     ],
     "25.1Q": [
      14130000000,
@@ -20534,6 +20529,11 @@ window.ATLAS_COMPANIES = [
      19345000000,
      6728000000,
      4760000000
+    ],
+    "26.4Q": [
+     22089000000,
+     7430000000,
+     4958000000
     ]
    },
    "periods": {
@@ -20556,10 +20556,6 @@ window.ATLAS_COMPANIES = [
     "FY2026": [
      "2025-06-01",
      "2026-05-31"
-    ],
-    "24.4Q": [
-     "2024-09-01",
-     "2024-11-30"
     ],
     "25.1Q": [
      "2024-12-01",
@@ -20588,6 +20584,10 @@ window.ATLAS_COMPANIES = [
     "26.3Q": [
      "2026-06-01",
      "2026-08-31"
+    ],
+    "26.4Q": [
+     "2026-09-01",
+     "2026-11-30"
     ]
    }
   },
