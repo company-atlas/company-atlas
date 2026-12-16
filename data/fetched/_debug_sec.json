@@ -864,22 +864,22 @@
       "last_filed": "2020-06-26"
     },
     "ContractWithCustomerLiabilityRevenueRecognized": {
-      "n": 59,
-      "last_end": "2026-08-02",
-      "last_form": "10-Q",
-      "last_filed": "2026-09-10"
+      "n": 61,
+      "last_end": "2026-11-01",
+      "last_form": "10-K",
+      "last_filed": "2026-12-16"
     },
     "CostOfRevenue": {
-      "n": 104,
-      "last_end": "2026-08-02",
-      "last_form": "10-Q",
-      "last_filed": "2026-09-10"
+      "n": 107,
+      "last_end": "2026-11-01",
+      "last_form": "10-K",
+      "last_filed": "2026-12-16"
     },
     "DisposalGroupIncludingDiscontinuedOperationRevenue": {
-      "n": 15,
+      "n": 16,
       "last_end": "2025-11-02",
       "last_form": "10-K",
-      "last_filed": "2025-12-18"
+      "last_filed": "2026-12-16"
     },
     "NetIncomeLoss": {
       "n": 32,
@@ -930,22 +930,22 @@
       "last_filed": "2019-06-14"
     },
     "OperatingIncomeLoss": {
-      "n": 147,
-      "last_end": "2026-08-02",
-      "last_form": "10-Q",
-      "last_filed": "2026-09-10"
+      "n": 150,
+      "last_end": "2026-11-01",
+      "last_form": "10-K",
+      "last_filed": "2026-12-16"
     },
     "ProfitLoss": {
-      "n": 196,
-      "last_end": "2026-08-02",
-      "last_form": "10-Q",
-      "last_filed": "2026-09-10"
+      "n": 199,
+      "last_end": "2026-11-01",
+      "last_form": "10-K",
+      "last_filed": "2026-12-16"
     },
     "RevenueFromContractWithCustomerExcludingAssessedTax": {
-      "n": 128,
-      "last_end": "2026-08-02",
-      "last_form": "10-Q",
-      "last_filed": "2026-09-10"
+      "n": 131,
+      "last_end": "2026-11-01",
+      "last_form": "10-K",
+      "last_filed": "2026-12-16"
     },
     "RevenueFromRelatedParties": {
       "n": 11,
@@ -1492,10 +1492,10 @@
       "last_filed": "2018-12-20"
     },
     "NetIncomeLoss": {
-      "n": 314,
-      "last_end": "2026-08-30",
-      "last_form": "10-K",
-      "last_filed": "2026-12-09"
+      "n": 316,
+      "last_end": "2026-11-22",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-16"
     },
     "NetIncomeLossAttributableToNoncontrollingInterest": {
       "n": 273,
@@ -1510,10 +1510,10 @@
       "last_filed": "2019-06-06"
     },
     "OperatingIncomeLoss": {
-      "n": 354,
-      "last_end": "2026-08-30",
-      "last_form": "10-K",
-      "last_filed": "2026-10-07"
+      "n": 356,
+      "last_end": "2026-11-22",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-16"
     },
     "OperatingLeasesIncomeStatementSubleaseRevenue": {
       "n": 6,
@@ -1528,10 +1528,10 @@
       "last_filed": "2025-10-08"
     },
     "RevenueFromContractWithCustomerExcludingAssessedTax": {
-      "n": 131,
-      "last_end": "2026-08-30",
-      "last_form": "10-K",
-      "last_filed": "2026-10-07"
+      "n": 133,
+      "last_end": "2026-11-22",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-16"
     },
     "RevenueFromEnrollmentAndRegistrationFeesExcludingHospitalityEnterprises": {
       "n": 178,
