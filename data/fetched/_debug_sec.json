@@ -2742,10 +2742,10 @@
       "last_filed": "2017-10-26"
     },
     "NetIncomeLoss": {
-      "n": 344,
-      "last_end": "2026-09-03",
-      "last_form": "10-K",
-      "last_filed": "2026-11-24"
+      "n": 346,
+      "last_end": "2026-12-03",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-18"
     },
     "NetIncomeLossAttributableToNoncontrollingInterest": {
       "n": 154,
@@ -2754,10 +2754,10 @@
       "last_filed": "2022-10-07"
     },
     "NetIncomeLossAttributableToParentDiluted": {
-      "n": 166,
-      "last_end": "2026-09-03",
-      "last_form": "10-K",
-      "last_filed": "2026-10-09"
+      "n": 168,
+      "last_end": "2026-12-03",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-18"
     },
     "NetIncomeLossAvailableToCommonStockholdersDiluted": {
       "n": 26,
@@ -2772,10 +2772,10 @@
       "last_filed": "2022-10-07"
     },
     "OperatingIncomeLoss": {
-      "n": 312,
-      "last_end": "2026-09-03",
-      "last_form": "10-K",
-      "last_filed": "2026-10-09"
+      "n": 314,
+      "last_end": "2026-12-03",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-18"
     },
     "OperatingLeasesIncomeStatementLeaseRevenue": {
       "n": 2,
@@ -2802,10 +2802,10 @@
       "last_filed": "2012-07-09"
     },
     "OtherOperatingIncomeExpenseNet": {
-      "n": 201,
-      "last_end": "2026-09-03",
-      "last_form": "10-K",
-      "last_filed": "2026-10-09"
+      "n": 203,
+      "last_end": "2026-12-03",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-18"
     },
     "ProfitLoss": {
       "n": 253,
@@ -2814,10 +2814,10 @@
       "last_filed": "2022-10-07"
     },
     "RevenueFromContractWithCustomerExcludingAssessedTax": {
-      "n": 120,
-      "last_end": "2026-09-03",
-      "last_form": "10-K",
-      "last_filed": "2026-10-09"
+      "n": 122,
+      "last_end": "2026-12-03",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-18"
     },
     "RevenueFromGrants": {
       "n": 2,
