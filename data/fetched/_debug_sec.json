@@ -3072,10 +3072,10 @@
       "last_filed": "2015-07-23"
     },
     "NetIncomeLoss": {
-      "n": 236,
-      "last_end": "2026-08-31",
+      "n": 240,
+      "last_end": "2026-11-30",
       "last_form": "10-Q",
-      "last_filed": "2026-10-02"
+      "last_filed": "2026-12-30"
     },
     "OtherComprehensiveIncomeLossReclassificationAdjustmentOnDerivativesIncludedInNetIncomeNetOfTax": {
       "n": 19,
@@ -3102,10 +3102,10 @@
       "last_filed": "2012-07-24"
     },
     "RevenueFromContractWithCustomerExcludingAssessedTax": {
-      "n": 100,
-      "last_end": "2026-08-31",
+      "n": 104,
+      "last_end": "2026-11-30",
       "last_form": "10-Q",
-      "last_filed": "2026-10-02"
+      "last_filed": "2026-12-30"
     },
     "RevenueFromContractWithCustomerIncludingAssessedTax": {
       "n": 3,
@@ -3118,6 +3118,12 @@
       "last_end": "2018-11-30",
       "last_form": "10-Q",
       "last_filed": "2019-01-08"
+    },
+    "OperatingIncomeLoss": {
+      "n": 4,
+      "last_end": "2026-11-30",
+      "last_form": "10-Q",
+      "last_filed": "2026-12-30"
     }
   },
   "nvidia": {

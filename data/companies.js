@@ -1,5 +1,5 @@
 // 이 파일은 scripts/build.py가 자동으로 만들어요. 직접 고치지 말고 content/ 폴더를 고쳐 주세요.
-window.ATLAS_META = {"fx": {"usdKrw": 1331.3, "asOf": "2026년 12월 29일 유럽중앙은행 기준환율"}, "updated": "2026년 12월 30일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "semco", "lgensol", "hyundai", "samsungbio", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "kia", "hanwhaaero", "samsungsdi", "hana", "doosanenerbility", "mobis", "sk", "lge", "hdhhi", "naver", "samsungfire", "lselectric", "woori", "hmm", "meritz", "hyosung", "posco", "hdelectric", "samsungsds", "koreazinc", "skt", "hanwhaocean", "kakao", "koreanair", "kt", "amore", "krafton", "hybe"], "미국": ["nvidia", "apple", "alphabet", "microsoft", "amazon", "broadcom", "spacex", "meta", "tesla", "lilly", "berkshire", "micron", "anthropic", "jpmorgan", "walmart", "amd", "visa", "exxon", "jnj", "mastercard", "intel", "abbvie", "cisco", "bofa", "amat", "costco", "caterpillar", "chevron", "unitedhealth", "lam", "geaero", "cocacola", "pg", "oracle", "palantir", "netflix", "mcdonalds", "disney", "nike", "coupang"]}};
+window.ATLAS_META = {"fx": {"usdKrw": 1333.4, "asOf": "2026년 12월 30일 유럽중앙은행 기준환율"}, "updated": "2026년 12월 31일", "homeOrder": {"한국": ["samsung", "skhynix", "sksquare", "semco", "lgensol", "hyundai", "samsungbio", "kbfg", "celltrion", "samsunglife", "samsungcnt", "shinhan", "kia", "hanwhaaero", "samsungsdi", "hana", "doosanenerbility", "mobis", "sk", "lge", "hdhhi", "naver", "samsungfire", "lselectric", "woori", "hmm", "meritz", "hyosung", "posco", "hdelectric", "samsungsds", "koreazinc", "skt", "hanwhaocean", "kakao", "koreanair", "kt", "amore", "krafton", "hybe"], "미국": ["nvidia", "apple", "alphabet", "microsoft", "amazon", "broadcom", "spacex", "meta", "tesla", "lilly", "berkshire", "micron", "anthropic", "jpmorgan", "walmart", "amd", "visa", "exxon", "jnj", "mastercard", "intel", "abbvie", "cisco", "bofa", "amat", "costco", "caterpillar", "chevron", "unitedhealth", "lam", "geaero", "cocacola", "pg", "oracle", "palantir", "netflix", "mcdonalds", "disney", "nike", "coupang"]}};
 window.ATLAS_COMPANIES = [
  {
   "id": "abbvie",
@@ -19632,75 +19632,89 @@ window.ATLAS_COMPANIES = [
    "quarterlyNote": "",
    "labels": [
     "매출",
+    "영업이익",
     "순이익"
    ],
    "annual": [
     [
      "FY2022",
      467,
+     null,
      60
     ],
     [
      "FY2023",
      512,
+     null,
      51
     ],
     [
      "FY2024",
      514,
+     null,
      57
     ],
     [
      "FY2025",
      463,
+     null,
      32
     ],
     [
      "FY2026",
      464,
+     null,
      31
     ]
    ],
    "quarterly": [
     [
-     "24.4Q",
-     124,
-     12
-    ],
-    [
      "25.1Q",
      113,
+     null,
      8
     ],
     [
      "25.2Q",
      111,
+     null,
      2
     ],
     [
      "25.3Q",
      117,
+     9,
      7
     ],
     [
      "25.4Q",
      124,
+     10,
      8
     ],
     [
      "26.1Q",
      113,
+     null,
      5
     ],
     [
      "26.2Q",
      110,
+     null,
      11
     ],
     [
      "26.3Q",
      112,
+     9,
      7
+    ],
+    [
+     "26.4Q",
+     110,
+     8,
+     5
     ]
    ],
    "source": "SEC EDGAR",
@@ -19708,55 +19722,68 @@ window.ATLAS_COMPANIES = [
    "exact": {
     "FY2022": [
      46710000000,
+     null,
      6046000000
     ],
     "FY2023": [
      51217000000,
+     null,
      5070000000
     ],
     "FY2024": [
      51362000000,
+     null,
      5700000000
     ],
     "FY2025": [
      46309000000,
+     null,
      3219000000
     ],
     "FY2026": [
      46398000000,
+     null,
      3108000000
-    ],
-    "24.4Q": [
-     12354000000,
-     1163000000
     ],
     "25.1Q": [
      11269000000,
+     null,
      794000000
     ],
     "25.2Q": [
      11097000000,
+     null,
      211000000
     ],
     "25.3Q": [
      11720000000,
+     927000000,
      727000000
     ],
     "25.4Q": [
      12427000000,
+     1006000000,
      792000000
     ],
     "26.1Q": [
      11279000000,
+     null,
      520000000
     ],
     "26.2Q": [
      10972000000,
+     null,
      1069000000
     ],
     "26.3Q": [
      11213000000,
+     888000000,
      712000000
+    ],
+    "26.4Q": [
+     11023000000,
+     820000000,
+     543000000
     ]
    },
    "periods": {
@@ -19779,10 +19806,6 @@ window.ATLAS_COMPANIES = [
     "FY2026": [
      "2025-06-01",
      "2026-05-31"
-    ],
-    "24.4Q": [
-     "2024-09-01",
-     "2024-11-30"
     ],
     "25.1Q": [
      "2024-12-01",
@@ -19811,9 +19834,12 @@ window.ATLAS_COMPANIES = [
     "26.3Q": [
      "2026-06-01",
      "2026-08-31"
+    ],
+    "26.4Q": [
+     "2026-09-01",
+     "2026-11-30"
     ]
-   },
-   "labelNote": "이 회사는 손익계산서에 영업이익을 따로 적지 않아서(공시에 영업이익 항목이 없어요) 매출과 순이익만 보여드려요."
+   }
   },
   "capLink": [
    "https://www.nasdaq.com/market-activity/stocks/nke",
